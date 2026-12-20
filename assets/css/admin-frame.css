@@ -1,0 +1,17 @@
+/* Injected into the preview while editing */
+html.is-edit{scroll-behavior:auto}
+.is-edit [data-section]{position:relative}
+.is-edit [data-section]:hover{outline:2px dashed rgba(180,83,42,.55);outline-offset:-2px}
+.is-edit [data-section]:hover::after{content:attr(data-label);position:absolute;top:6px;left:6px;z-index:99;background:#b4532a;color:#fff;font:600 11px/1 system-ui,sans-serif;padding:5px 8px;border-radius:4px;letter-spacing:.03em;text-transform:none;pointer-events:none}
+.is-edit .hdr[data-section]:hover::after{top:auto;bottom:-24px}
+.is-edit [data-k],.is-edit [data-img],.is-edit [data-video],.is-edit [data-lk],.is-edit [data-b]{cursor:pointer}
+.is-edit [data-k]:hover,.is-edit [data-b]:hover,.is-edit [data-lk]:hover{outline:2px solid #2b6cb0;outline-offset:2px}
+.is-edit [data-img]:hover,.is-edit [data-video]:hover{outline:3px solid #2b6cb0;outline-offset:-3px}
+.is-edit .adm-sel{outline:3px solid #b4532a!important;outline-offset:2px}
+.is-edit [contenteditable]{outline:3px solid #b4532a!important;background:rgba(255,255,255,.08);cursor:text}
+.is-edit .sec-hidden{display:block!important;opacity:.35;filter:grayscale(1);position:relative}
+.is-edit .sec-hidden::before{content:"Hidden on the live site";position:absolute;inset:0;z-index:98;display:grid;place-items:center;font:700 14px system-ui;color:#fff;background:repeating-linear-gradient(45deg,rgba(0,0,0,.35) 0 12px,rgba(0,0,0,.2) 12px 24px)}
+.is-edit .split{opacity:1!important}
+.is-edit .hero__vid{display:none}
+.is-edit .dock{position:static}
+.is-edit .drawer{display:none!important}

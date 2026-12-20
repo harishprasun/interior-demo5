@@ -1,0 +1,3511 @@
+[
+ {
+  "slug": "living-sunlit-lounge",
+  "alt": "Sunlit living room with leather sofa, gallery wall and indoor plants",
+  "categories": [
+   "living",
+   "home"
+  ],
+  "unsplash_id": "photo-1600210492486-724fe5c67fb0",
+  "source": "https://unsplash.com/photos/1600210492486-724fe5c67fb0",
+  "source_url": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-sunlit-lounge-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-sunlit-lounge-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-sunlit-lounge-m.webp",
+    "width": 720,
+    "height": 900
+   },
+   "p": {
+    "file": "assets/images/living-sunlit-lounge-p.webp",
+    "width": 720,
+    "height": 1280
+   }
+  }
+ },
+ {
+  "slug": "living-open-plan-grey",
+  "alt": "Open-plan living area with grey sectional sofa and timber accent wall",
+  "categories": [
+   "living",
+   "home"
+  ],
+  "unsplash_id": "photo-1600607687939-ce8a6c25118c",
+  "source": "https://unsplash.com/photos/1600607687939-ce8a6c25118c",
+  "source_url": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-open-plan-grey-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-open-plan-grey-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-open-plan-grey-m.webp",
+    "width": 720,
+    "height": 900
+   },
+   "p": {
+    "file": "assets/images/living-open-plan-grey-p.webp",
+    "width": 720,
+    "height": 1280
+   }
+  }
+ },
+ {
+  "slug": "living-staircase-lounge",
+  "alt": "Double-height living room with floating timber staircase",
+  "categories": [
+   "living",
+   "home",
+   "flooring"
+  ],
+  "unsplash_id": "photo-1600566753086-00f18fb6b3ea",
+  "source": "https://unsplash.com/photos/1600566753086-00f18fb6b3ea",
+  "source_url": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-staircase-lounge-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-staircase-lounge-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-staircase-lounge-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "glazed-stair-pool-view",
+  "alt": "Glass-walled stairwell overlooking a pool deck",
+  "categories": [
+   "glazing",
+   "home"
+  ],
+  "unsplash_id": "photo-1600573472550-8090b5e0745e",
+  "source": "https://unsplash.com/photos/1600573472550-8090b5e0745e",
+  "source_url": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e",
+  "variants": {
+   "d": {
+    "file": "assets/images/glazed-stair-pool-view-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/glazed-stair-pool-view-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/glazed-stair-pool-view-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-monochrome",
+  "alt": "Monochrome living room with built-in shelving and round coffee table",
+  "categories": [
+   "living",
+   "tv"
+  ],
+  "unsplash_id": "photo-1600121848594-d8644e57abab",
+  "source": "https://unsplash.com/photos/1600121848594-d8644e57abab",
+  "source_url": "https://images.unsplash.com/photo-1600121848594-d8644e57abab",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-monochrome-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-monochrome-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-monochrome-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-warm-neutral",
+  "alt": "Warm neutral lounge with clerestory window and low sofa",
+  "categories": [
+   "living",
+   "home"
+  ],
+  "unsplash_id": "photo-1618221195710-dd6b41faaea6",
+  "source": "https://unsplash.com/photos/1618221195710-dd6b41faaea6",
+  "source_url": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-warm-neutral-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-warm-neutral-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-warm-neutral-m.webp",
+    "width": 720,
+    "height": 900
+   },
+   "p": {
+    "file": "assets/images/living-warm-neutral-p.webp",
+    "width": 720,
+    "height": 1280
+   }
+  }
+ },
+ {
+  "slug": "living-mustard-console",
+  "alt": "Styled entryway with mustard console, round mirror and plants",
+  "categories": [
+   "living",
+   "wall",
+   "style"
+  ],
+  "unsplash_id": "photo-1618220179428-22790b461013",
+  "source": "https://unsplash.com/photos/1618220179428-22790b461013",
+  "source_url": "https://images.unsplash.com/photo-1618220179428-22790b461013",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-mustard-console-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-mustard-console-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-mustard-console-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-cream-sectional",
+  "alt": "Cream sectional sofa with textured wall art and pouf",
+  "categories": [
+   "living",
+   "style"
+  ],
+  "unsplash_id": "photo-1616486338812-3dadae4b4ace",
+  "source": "https://unsplash.com/photos/1616486338812-3dadae4b4ace",
+  "source_url": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-cream-sectional-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-cream-sectional-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-cream-sectional-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bedroom-charcoal-luxe",
+  "alt": "Charcoal feature-wall bedroom with channel-tufted bed and brass pendant",
+  "categories": [
+   "bedroom",
+   "lights",
+   "home"
+  ],
+  "unsplash_id": "photo-1616594039964-ae9021a400a0",
+  "source": "https://unsplash.com/photos/1616594039964-ae9021a400a0",
+  "source_url": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0",
+  "variants": {
+   "d": {
+    "file": "assets/images/bedroom-charcoal-luxe-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bedroom-charcoal-luxe-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bedroom-charcoal-luxe-m.webp",
+    "width": 720,
+    "height": 900
+   },
+   "p": {
+    "file": "assets/images/bedroom-charcoal-luxe-p.webp",
+    "width": 720,
+    "height": 1280
+   }
+  }
+ },
+ {
+  "slug": "living-bright-white",
+  "alt": "Bright white living room with chandelier and three-seater sofas",
+  "categories": [
+   "living",
+   "false-ceiling"
+  ],
+  "unsplash_id": "photo-1616137466211-f939a420be84",
+  "source": "https://unsplash.com/photos/1616137466211-f939a420be84",
+  "source_url": "https://images.unsplash.com/photo-1616137466211-f939a420be84",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-bright-white-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-bright-white-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-bright-white-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "kitchen-white-handleless",
+  "alt": "Handleless white modular kitchen with grey backsplash",
+  "categories": [
+   "kitchen"
+  ],
+  "unsplash_id": "photo-1556911220-bff31c812dba",
+  "source": "https://unsplash.com/photos/1556911220-bff31c812dba",
+  "source_url": "https://images.unsplash.com/photo-1556911220-bff31c812dba",
+  "variants": {
+   "d": {
+    "file": "assets/images/kitchen-white-handleless-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/kitchen-white-handleless-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/kitchen-white-handleless-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "kitchen-classic-shaker",
+  "alt": "Classic shaker kitchen with marble counters and glass-front cabinets",
+  "categories": [
+   "kitchen",
+   "crockery"
+  ],
+  "unsplash_id": "photo-1556912173-3bb406ef7e77",
+  "source": "https://unsplash.com/photos/1556912173-3bb406ef7e77",
+  "source_url": "https://images.unsplash.com/photo-1556912173-3bb406ef7e77",
+  "variants": {
+   "d": {
+    "file": "assets/images/kitchen-classic-shaker-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/kitchen-classic-shaker-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/kitchen-classic-shaker-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "kitchen-island-pendants",
+  "alt": "Modular kitchen island with black pendant lights and bar stools",
+  "categories": [
+   "kitchen",
+   "lights"
+  ],
+  "unsplash_id": "photo-1484154218962-a197022b5858",
+  "source": "https://unsplash.com/photos/1484154218962-a197022b5858",
+  "source_url": "https://images.unsplash.com/photo-1484154218962-a197022b5858",
+  "variants": {
+   "d": {
+    "file": "assets/images/kitchen-island-pendants-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/kitchen-island-pendants-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/kitchen-island-pendants-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-herringbone-tv",
+  "alt": "Minimal TV wall with long white console on herringbone floor",
+  "categories": [
+   "tv",
+   "flooring",
+   "living"
+  ],
+  "unsplash_id": "photo-1493809842364-78817add7ffb",
+  "source": "https://unsplash.com/photos/1493809842364-78817add7ffb",
+  "source_url": "https://images.unsplash.com/photo-1493809842364-78817add7ffb",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-herringbone-tv-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-herringbone-tv-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-herringbone-tv-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-plant-filled",
+  "alt": "Plant-filled living room with built-in bookshelves",
+  "categories": [
+   "living",
+   "style"
+  ],
+  "unsplash_id": "photo-1502672260266-1c1ef2d93688",
+  "source": "https://unsplash.com/photos/1502672260266-1c1ef2d93688",
+  "source_url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-plant-filled-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-plant-filled-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-plant-filled-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-blue-art",
+  "alt": "Symmetrical living room with blue cushions and abstract artwork",
+  "categories": [
+   "living",
+   "style"
+  ],
+  "unsplash_id": "photo-1505691938895-1758d7feb511",
+  "source": "https://unsplash.com/photos/1505691938895-1758d7feb511",
+  "source_url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-blue-art-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-blue-art-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-blue-art-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "office-corridor-concrete",
+  "alt": "Office corridor with polished concrete floor and glass partitions",
+  "categories": [
+   "office",
+   "flooring",
+   "cabin"
+  ],
+  "unsplash_id": "photo-1497366216548-37526070297c",
+  "source": "https://unsplash.com/photos/1497366216548-37526070297c",
+  "source_url": "https://images.unsplash.com/photo-1497366216548-37526070297c",
+  "variants": {
+   "d": {
+    "file": "assets/images/office-corridor-concrete-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/office-corridor-concrete-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/office-corridor-concrete-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "office-glass-floor",
+  "alt": "Open office floor with full-height glazing and concrete ceiling",
+  "categories": [
+   "office",
+   "glazing",
+   "commercial"
+  ],
+  "unsplash_id": "photo-1497366811353-6870744d04b2",
+  "source": "https://unsplash.com/photos/1497366811353-6870744d04b2",
+  "source_url": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+  "variants": {
+   "d": {
+    "file": "assets/images/office-glass-floor-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/office-glass-floor-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/office-glass-floor-m.webp",
+    "width": 720,
+    "height": 900
+   },
+   "p": {
+    "file": "assets/images/office-glass-floor-p.webp",
+    "width": 720,
+    "height": 1280
+   }
+  }
+ },
+ {
+  "slug": "office-window-desk",
+  "alt": "Bright workspace desk beside floor-to-ceiling glass",
+  "categories": [
+   "office",
+   "glazing"
+  ],
+  "unsplash_id": "photo-1497215728101-856f4ea42174",
+  "source": "https://unsplash.com/photos/1497215728101-856f4ea42174",
+  "source_url": "https://images.unsplash.com/photo-1497215728101-856f4ea42174",
+  "variants": {
+   "d": {
+    "file": "assets/images/office-window-desk-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/office-window-desk-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/office-window-desk-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "office-lounge-partitions",
+  "alt": "Office breakout lounge with timber-framed glass partitions",
+  "categories": [
+   "office",
+   "cabin",
+   "commercial"
+  ],
+  "unsplash_id": "photo-1524758631624-e2822e304c36",
+  "source": "https://unsplash.com/photos/1524758631624-e2822e304c36",
+  "source_url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36",
+  "variants": {
+   "d": {
+    "file": "assets/images/office-lounge-partitions-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/office-lounge-partitions-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/office-lounge-partitions-m.webp",
+    "width": 720,
+    "height": 900
+   },
+   "p": {
+    "file": "assets/images/office-lounge-partitions-p.webp",
+    "width": 720,
+    "height": 1280
+   }
+  }
+ },
+ {
+  "slug": "office-open-ceiling-services",
+  "alt": "Large open office with exposed ceiling ducting and services",
+  "categories": [
+   "office",
+   "hvac",
+   "false-ceiling",
+   "network",
+   "commercial"
+  ],
+  "unsplash_id": "photo-1531973576160-7125cd663d86",
+  "source": "https://unsplash.com/photos/1531973576160-7125cd663d86",
+  "source_url": "https://images.unsplash.com/photo-1531973576160-7125cd663d86",
+  "variants": {
+   "d": {
+    "file": "assets/images/office-open-ceiling-services-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/office-open-ceiling-services-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/office-open-ceiling-services-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bath-glass-shower",
+  "alt": "Bathroom with frameless glass shower and floating vanity",
+  "categories": [
+   "bathroom",
+   "plumbing"
+  ],
+  "unsplash_id": "photo-1584622650111-993a426fbf0a",
+  "source": "https://unsplash.com/photos/1584622650111-993a426fbf0a",
+  "source_url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+  "variants": {
+   "d": {
+    "file": "assets/images/bath-glass-shower-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bath-glass-shower-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bath-glass-shower-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bath-freestanding-tub",
+  "alt": "White bathroom with freestanding tub and wall-mounted taps",
+  "categories": [
+   "bathroom",
+   "plumbing"
+  ],
+  "unsplash_id": "photo-1620626011761-996317b8d101",
+  "source": "https://unsplash.com/photos/1620626011761-996317b8d101",
+  "source_url": "https://images.unsplash.com/photo-1620626011761-996317b8d101",
+  "variants": {
+   "d": {
+    "file": "assets/images/bath-freestanding-tub-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bath-freestanding-tub-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bath-freestanding-tub-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "dining-emerald-chairs",
+  "alt": "Dining room with emerald velvet chairs and statement light",
+  "categories": [
+   "dining",
+   "lights"
+  ],
+  "unsplash_id": "photo-1617806118233-18e1de247200",
+  "source": "https://unsplash.com/photos/1617806118233-18e1de247200",
+  "source_url": "https://images.unsplash.com/photo-1617806118233-18e1de247200",
+  "variants": {
+   "d": {
+    "file": "assets/images/dining-emerald-chairs-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/dining-emerald-chairs-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/dining-emerald-chairs-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bedroom-soft-grey",
+  "alt": "Soft grey bedroom with tufted bench and framed art",
+  "categories": [
+   "bedroom"
+  ],
+  "unsplash_id": "photo-1595526114035-0d45ed16cfbf",
+  "source": "https://unsplash.com/photos/1595526114035-0d45ed16cfbf",
+  "source_url": "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf",
+  "variants": {
+   "d": {
+    "file": "assets/images/bedroom-soft-grey-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bedroom-soft-grey-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bedroom-soft-grey-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bedroom-orange-ottomans",
+  "alt": "Bedroom with rust ottomans and bold abstract art",
+  "categories": [
+   "bedroom",
+   "style"
+  ],
+  "unsplash_id": "photo-1540518614846-7eded433c457",
+  "source": "https://unsplash.com/photos/1540518614846-7eded433c457",
+  "source_url": "https://images.unsplash.com/photo-1540518614846-7eded433c457",
+  "variants": {
+   "d": {
+    "file": "assets/images/bedroom-orange-ottomans-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bedroom-orange-ottomans-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bedroom-orange-ottomans-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "wardrobe-walnut-doors",
+  "alt": "Full-height walnut veneer wardrobe shutters",
+  "categories": [
+   "wardrobe",
+   "door"
+  ],
+  "unsplash_id": "photo-1558997519-83ea9252edf8",
+  "source": "https://unsplash.com/photos/1558997519-83ea9252edf8",
+  "source_url": "https://images.unsplash.com/photo-1558997519-83ea9252edf8",
+  "variants": {
+   "d": {
+    "file": "assets/images/wardrobe-walnut-doors-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/wardrobe-walnut-doors-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/wardrobe-walnut-doors-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "wardrobe-open-loft-shelf",
+  "alt": "Tall open shelving unit used as a loft storage column",
+  "categories": [
+   "wardrobe"
+  ],
+  "unsplash_id": "photo-1595428774223-ef52624120d2",
+  "source": "https://unsplash.com/photos/1595428774223-ef52624120d2",
+  "source_url": "https://images.unsplash.com/photo-1595428774223-ef52624120d2",
+  "variants": {
+   "d": {
+    "file": "assets/images/wardrobe-open-loft-shelf-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/wardrobe-open-loft-shelf-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/wardrobe-open-loft-shelf-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-minimal-plants",
+  "alt": "Minimal living corner with dark sofa, drawers and potted plants",
+  "categories": [
+   "living",
+   "painting"
+  ],
+  "unsplash_id": "photo-1513694203232-719a280e022f",
+  "source": "https://unsplash.com/photos/1513694203232-719a280e022f",
+  "source_url": "https://images.unsplash.com/photo-1513694203232-719a280e022f",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-minimal-plants-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-minimal-plants-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-minimal-plants-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-boho-mirrors",
+  "alt": "Neutral boho living room with rattan mirrors and soft furnishings",
+  "categories": [
+   "living",
+   "wall",
+   "style"
+  ],
+  "unsplash_id": "photo-1631679706909-1844bbd07221",
+  "source": "https://unsplash.com/photos/1631679706909-1844bbd07221",
+  "source_url": "https://images.unsplash.com/photo-1631679706909-1844bbd07221",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-boho-mirrors-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-boho-mirrors-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-boho-mirrors-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "kitchen-l-shaped-grey",
+  "alt": "L-shaped modular kitchen in charcoal with open shelves",
+  "categories": [
+   "kitchen"
+  ],
+  "unsplash_id": "photo-1600489000022-c2086d79f9d4",
+  "source": "https://unsplash.com/photos/1600489000022-c2086d79f9d4",
+  "source_url": "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4",
+  "variants": {
+   "d": {
+    "file": "assets/images/kitchen-l-shaped-grey-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/kitchen-l-shaped-grey-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/kitchen-l-shaped-grey-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bedroom-plants-sage",
+  "alt": "Cosy bedroom with sage bedding, plants and gallery wall",
+  "categories": [
+   "bedroom",
+   "wall"
+  ],
+  "unsplash_id": "photo-1615874959474-d609969a20ed",
+  "source": "https://unsplash.com/photos/1615874959474-d609969a20ed",
+  "source_url": "https://images.unsplash.com/photo-1615874959474-d609969a20ed",
+  "variants": {
+   "d": {
+    "file": "assets/images/bedroom-plants-sage-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bedroom-plants-sage-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bedroom-plants-sage-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-heritage-rug",
+  "alt": "Living room with heritage rug and woven wall plates",
+  "categories": [
+   "living",
+   "style"
+  ],
+  "unsplash_id": "photo-1617103996702-96ff29b1c467",
+  "source": "https://unsplash.com/photos/1617103996702-96ff29b1c467",
+  "source_url": "https://images.unsplash.com/photo-1617103996702-96ff29b1c467",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-heritage-rug-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-heritage-rug-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-heritage-rug-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "exterior-cedar-cube",
+  "alt": "Contemporary home exterior with cedar-clad volume",
+  "categories": [
+   "exterior",
+   "cladding"
+  ],
+  "unsplash_id": "photo-1600047509807-ba8f99d2cdde",
+  "source": "https://unsplash.com/photos/1600047509807-ba8f99d2cdde",
+  "source_url": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde",
+  "variants": {
+   "d": {
+    "file": "assets/images/exterior-cedar-cube-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/exterior-cedar-cube-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/exterior-cedar-cube-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bath-charcoal-spa",
+  "alt": "Charcoal spa bathroom with freestanding bath",
+  "categories": [
+   "bathroom"
+  ],
+  "unsplash_id": "photo-1600566752355-35792bedcfea",
+  "source": "https://unsplash.com/photos/1600566752355-35792bedcfea",
+  "source_url": "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
+  "variants": {
+   "d": {
+    "file": "assets/images/bath-charcoal-spa-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bath-charcoal-spa-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bath-charcoal-spa-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "exterior-dark-cladding",
+  "alt": "Night view of a home with dark cladding and timber fins",
+  "categories": [
+   "exterior",
+   "cladding",
+   "lights"
+  ],
+  "unsplash_id": "photo-1600585154526-990dced4db0d",
+  "source": "https://unsplash.com/photos/1600585154526-990dced4db0d",
+  "source_url": "https://images.unsplash.com/photo-1600585154526-990dced4db0d",
+  "variants": {
+   "d": {
+    "file": "assets/images/exterior-dark-cladding-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/exterior-dark-cladding-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/exterior-dark-cladding-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bedroom-calm-white",
+  "alt": "Calm white bedroom with black window frames",
+  "categories": [
+   "bedroom",
+   "painting"
+  ],
+  "unsplash_id": "photo-1600607687644-c7171b42498f",
+  "source": "https://unsplash.com/photos/1600607687644-c7171b42498f",
+  "source_url": "https://images.unsplash.com/photo-1600607687644-c7171b42498f",
+  "variants": {
+   "d": {
+    "file": "assets/images/bedroom-calm-white-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bedroom-calm-white-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bedroom-calm-white-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-arched-windows",
+  "alt": "Living room with arched windows, timber beams and fireplace wall",
+  "categories": [
+   "living",
+   "false-ceiling",
+   "style"
+  ],
+  "unsplash_id": "photo-1600210491892-03d54c0aaf87",
+  "source": "https://unsplash.com/photos/1600210491892-03d54c0aaf87",
+  "source_url": "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-arched-windows-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-arched-windows-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-arched-windows-m.webp",
+    "width": 720,
+    "height": 900
+   },
+   "p": {
+    "file": "assets/images/living-arched-windows-p.webp",
+    "width": 720,
+    "height": 1280
+   }
+  }
+ },
+ {
+  "slug": "living-gallery-sofa",
+  "alt": "White sofa with curated monochrome art wall",
+  "categories": [
+   "living",
+   "wall"
+  ],
+  "unsplash_id": "photo-1600210491369-e753d80a41f3",
+  "source": "https://unsplash.com/photos/1600210491369-e753d80a41f3",
+  "source_url": "https://images.unsplash.com/photo-1600210491369-e753d80a41f3",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-gallery-sofa-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-gallery-sofa-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-gallery-sofa-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bedroom-line-art",
+  "alt": "Bedroom with black headboard, line-art frames and wall sconce",
+  "categories": [
+   "bedroom",
+   "lights"
+  ],
+  "unsplash_id": "photo-1586105251261-72a756497a11",
+  "source": "https://unsplash.com/photos/1586105251261-72a756497a11",
+  "source_url": "https://images.unsplash.com/photo-1586105251261-72a756497a11",
+  "variants": {
+   "d": {
+    "file": "assets/images/bedroom-line-art-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bedroom-line-art-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bedroom-line-art-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bath-blush-tub",
+  "alt": "Blush stone bathtub beside textured plaster wall",
+  "categories": [
+   "bathroom"
+  ],
+  "unsplash_id": "photo-1507652313519-d4e9174996dd",
+  "source": "https://unsplash.com/photos/1507652313519-d4e9174996dd",
+  "source_url": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd",
+  "variants": {
+   "d": {
+    "file": "assets/images/bath-blush-tub-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bath-blush-tub-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bath-blush-tub-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "kitchen-dark-gloss",
+  "alt": "Dark modular kitchen with mosaic backsplash",
+  "categories": [
+   "kitchen"
+  ],
+  "unsplash_id": "photo-1564540586988-aa4e53c3d799",
+  "source": "https://unsplash.com/photos/1564540586988-aa4e53c3d799",
+  "source_url": "https://images.unsplash.com/photo-1564540586988-aa4e53c3d799",
+  "variants": {
+   "d": {
+    "file": "assets/images/kitchen-dark-gloss-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/kitchen-dark-gloss-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/kitchen-dark-gloss-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "kitchen-brass-tap",
+  "alt": "Kitchen sink counter with brass tap and herbs",
+  "categories": [
+   "kitchen",
+   "plumbing"
+  ],
+  "unsplash_id": "photo-1565538810643-b5bdb714032a",
+  "source": "https://unsplash.com/photos/1565538810643-b5bdb714032a",
+  "source_url": "https://images.unsplash.com/photo-1565538810643-b5bdb714032a",
+  "variants": {
+   "d": {
+    "file": "assets/images/kitchen-brass-tap-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/kitchen-brass-tap-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/kitchen-brass-tap-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "office-brick-team",
+  "alt": "Brick-walled studio office with collaboration lounge",
+  "categories": [
+   "office",
+   "commercial"
+  ],
+  "unsplash_id": "photo-1556761175-5973dc0f32e7",
+  "source": "https://unsplash.com/photos/1556761175-5973dc0f32e7",
+  "source_url": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7",
+  "variants": {
+   "d": {
+    "file": "assets/images/office-brick-team-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/office-brick-team-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/office-brick-team-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "office-boardroom-view",
+  "alt": "Boardroom with long timber table and city view",
+  "categories": [
+   "office",
+   "video-conf",
+   "commercial"
+  ],
+  "unsplash_id": "photo-1517502884422-41eaead166d4",
+  "source": "https://unsplash.com/photos/1517502884422-41eaead166d4",
+  "source_url": "https://images.unsplash.com/photo-1517502884422-41eaead166d4",
+  "variants": {
+   "d": {
+    "file": "assets/images/office-boardroom-view-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/office-boardroom-view-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/office-boardroom-view-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "office-large-floor",
+  "alt": "Large-format open office with linear lighting",
+  "categories": [
+   "office",
+   "lights",
+   "commercial"
+  ],
+  "unsplash_id": "photo-1504384308090-c894fdcc538d",
+  "source": "https://unsplash.com/photos/1504384308090-c894fdcc538d",
+  "source_url": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+  "variants": {
+   "d": {
+    "file": "assets/images/office-large-floor-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/office-large-floor-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/office-large-floor-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "office-meeting-pendants",
+  "alt": "Small meeting table under pendant lights",
+  "categories": [
+   "office",
+   "video-conf"
+  ],
+  "unsplash_id": "photo-1521737604893-d14cc237f11d",
+  "source": "https://unsplash.com/photos/1521737604893-d14cc237f11d",
+  "source_url": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+  "variants": {
+   "d": {
+    "file": "assets/images/office-meeting-pendants-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/office-meeting-pendants-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/office-meeting-pendants-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "cctv-camera-array",
+  "alt": "Array of security cameras on a dark wall",
+  "categories": [
+   "cctv"
+  ],
+  "unsplash_id": "photo-1557597774-9d273605dfa9",
+  "source": "https://unsplash.com/photos/1557597774-9d273605dfa9",
+  "source_url": "https://images.unsplash.com/photo-1557597774-9d273605dfa9",
+  "variants": {
+   "d": {
+    "file": "assets/images/cctv-camera-array-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/cctv-camera-array-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/cctv-camera-array-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "access-smart-lock",
+  "alt": "Smartphone-controlled smart door lock",
+  "categories": [
+   "access",
+   "door"
+  ],
+  "unsplash_id": "photo-1558002038-1055907df827",
+  "source": "https://unsplash.com/photos/1558002038-1055907df827",
+  "source_url": "https://images.unsplash.com/photo-1558002038-1055907df827",
+  "variants": {
+   "d": {
+    "file": "assets/images/access-smart-lock-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/access-smart-lock-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/access-smart-lock-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "electrical-technician",
+  "alt": "Electrician testing a distribution board",
+  "categories": [
+   "electrical",
+   "fire"
+  ],
+  "unsplash_id": "photo-1621905251189-08b45d6a269e",
+  "source": "https://unsplash.com/photos/1621905251189-08b45d6a269e",
+  "source_url": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e",
+  "variants": {
+   "d": {
+    "file": "assets/images/electrical-technician-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/electrical-technician-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/electrical-technician-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "planning-drawings",
+  "alt": "Designer working on floor-plan drawings",
+  "categories": [
+   "planning"
+  ],
+  "unsplash_id": "photo-1581092160562-40aa08e78837",
+  "source": "https://unsplash.com/photos/1581092160562-40aa08e78837",
+  "source_url": "https://images.unsplash.com/photo-1581092160562-40aa08e78837",
+  "variants": {
+   "d": {
+    "file": "assets/images/planning-drawings-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/planning-drawings-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/planning-drawings-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "painting-roller",
+  "alt": "Paint roller applying fresh colour to a wall",
+  "categories": [
+   "painting"
+  ],
+  "unsplash_id": "photo-1562259949-e8e7689d7828",
+  "source": "https://unsplash.com/photos/1562259949-e8e7689d7828",
+  "source_url": "https://images.unsplash.com/photo-1562259949-e8e7689d7828",
+  "variants": {
+   "d": {
+    "file": "assets/images/painting-roller-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/painting-roller-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/painting-roller-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "site-carpentry",
+  "alt": "Carpenter cutting timber on site",
+  "categories": [
+   "process",
+   "cabin"
+  ],
+  "unsplash_id": "photo-1589939705384-5185137a7f0f",
+  "source": "https://unsplash.com/photos/1589939705384-5185137a7f0f",
+  "source_url": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f",
+  "variants": {
+   "d": {
+    "file": "assets/images/site-carpentry-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/site-carpentry-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/site-carpentry-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "wall-gallery-shelves",
+  "alt": "Picture ledges styled with colourful art prints",
+  "categories": [
+   "wall",
+   "wallpaper"
+  ],
+  "unsplash_id": "photo-1513519245088-0e12902e5a38",
+  "source": "https://unsplash.com/photos/1513519245088-0e12902e5a38",
+  "source_url": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38",
+  "variants": {
+   "d": {
+    "file": "assets/images/wall-gallery-shelves-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/wall-gallery-shelves-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/wall-gallery-shelves-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "lights-pendant-table",
+  "alt": "Pendant light over a concrete dining table",
+  "categories": [
+   "lights"
+  ],
+  "unsplash_id": "photo-1524484485831-a92ffc0de03f",
+  "source": "https://unsplash.com/photos/1524484485831-a92ffc0de03f",
+  "source_url": "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f",
+  "variants": {
+   "d": {
+    "file": "assets/images/lights-pendant-table-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/lights-pendant-table-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/lights-pendant-table-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "lights-black-pendant",
+  "alt": "Black dome pendant lamp with warm bulb",
+  "categories": [
+   "lights"
+  ],
+  "unsplash_id": "photo-1565814329452-e1efa11c5b89",
+  "source": "https://unsplash.com/photos/1565814329452-e1efa11c5b89",
+  "source_url": "https://images.unsplash.com/photo-1565814329452-e1efa11c5b89",
+  "variants": {
+   "d": {
+    "file": "assets/images/lights-black-pendant-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/lights-black-pendant-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/lights-black-pendant-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "glazing-towers",
+  "alt": "Glass curtain-wall towers seen from below",
+  "categories": [
+   "glazing",
+   "commercial"
+  ],
+  "unsplash_id": "photo-1486406146926-c627a92ad1ab",
+  "source": "https://unsplash.com/photos/1486406146926-c627a92ad1ab",
+  "source_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab",
+  "variants": {
+   "d": {
+    "file": "assets/images/glazing-towers-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/glazing-towers-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/glazing-towers-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "glazing-geometric-facade",
+  "alt": "Geometric glass and metal facade",
+  "categories": [
+   "glazing",
+   "cladding",
+   "commercial"
+  ],
+  "unsplash_id": "photo-1487958449943-2429e8be8625",
+  "source": "https://unsplash.com/photos/1487958449943-2429e8be8625",
+  "source_url": "https://images.unsplash.com/photo-1487958449943-2429e8be8625",
+  "variants": {
+   "d": {
+    "file": "assets/images/glazing-geometric-facade-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/glazing-geometric-facade-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/glazing-geometric-facade-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "kitchen-blue-tall-units",
+  "alt": "Modern kitchen with tall blue units and marble island",
+  "categories": [
+   "kitchen"
+  ],
+  "unsplash_id": "photo-1588854337236-6889d631faa8",
+  "source": "https://unsplash.com/photos/1588854337236-6889d631faa8",
+  "source_url": "https://images.unsplash.com/photo-1588854337236-6889d631faa8",
+  "variants": {
+   "d": {
+    "file": "assets/images/kitchen-blue-tall-units-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/kitchen-blue-tall-units-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/kitchen-blue-tall-units-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "commercial-auditorium",
+  "alt": "Auditorium with stage lighting and tiered seating",
+  "categories": [
+   "commercial",
+   "av",
+   "lights"
+  ],
+  "unsplash_id": "photo-1587825140708-dfaf72ae4b04",
+  "source": "https://unsplash.com/photos/1587825140708-dfaf72ae4b04",
+  "source_url": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04",
+  "variants": {
+   "d": {
+    "file": "assets/images/commercial-auditorium-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/commercial-auditorium-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/commercial-auditorium-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "network-patch-panel",
+  "alt": "Structured cabling patch panel with blue cables",
+  "categories": [
+   "network"
+  ],
+  "unsplash_id": "photo-1544197150-b99a580bb7a8",
+  "source": "https://unsplash.com/photos/1544197150-b99a580bb7a8",
+  "source_url": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8",
+  "variants": {
+   "d": {
+    "file": "assets/images/network-patch-panel-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/network-patch-panel-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/network-patch-panel-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "network-server-rack",
+  "alt": "Server rack with neatly bundled cabling",
+  "categories": [
+   "network"
+  ],
+  "unsplash_id": "photo-1558494949-ef010cbdcc31",
+  "source": "https://unsplash.com/photos/1558494949-ef010cbdcc31",
+  "source_url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31",
+  "variants": {
+   "d": {
+    "file": "assets/images/network-server-rack-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/network-server-rack-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/network-server-rack-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "electrical-engineer",
+  "alt": "Site engineer beside an electrical panel",
+  "categories": [
+   "electrical"
+  ],
+  "unsplash_id": "photo-1621905252507-b35492cc74b4",
+  "source": "https://unsplash.com/photos/1621905252507-b35492cc74b4",
+  "source_url": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4",
+  "variants": {
+   "d": {
+    "file": "assets/images/electrical-engineer-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/electrical-engineer-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/electrical-engineer-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "study-sage-wall",
+  "alt": "Home study with sage green painted wall",
+  "categories": [
+   "painting",
+   "wallpaper",
+   "office"
+  ],
+  "unsplash_id": "photo-1600494603989-9650cf6ddd3d",
+  "source": "https://unsplash.com/photos/1600494603989-9650cf6ddd3d",
+  "source_url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+  "variants": {
+   "d": {
+    "file": "assets/images/study-sage-wall-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/study-sage-wall-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/study-sage-wall-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-bay-window",
+  "alt": "Spacious living room with bay window and fireplace",
+  "categories": [
+   "living"
+  ],
+  "unsplash_id": "photo-1560448204-e02f11c3d0e2",
+  "source": "https://unsplash.com/photos/1560448204-e02f11c3d0e2",
+  "source_url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-bay-window-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-bay-window-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-bay-window-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "dining-pendant-open",
+  "alt": "Open dining area with copper pendants",
+  "categories": [
+   "dining",
+   "lights"
+  ],
+  "unsplash_id": "photo-1560185007-cde436f6a4d0",
+  "source": "https://unsplash.com/photos/1560185007-cde436f6a4d0",
+  "source_url": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0",
+  "variants": {
+   "d": {
+    "file": "assets/images/dining-pendant-open-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/dining-pendant-open-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/dining-pendant-open-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bedroom-grey-rug",
+  "alt": "Grey bedroom with patterned rug",
+  "categories": [
+   "bedroom"
+  ],
+  "unsplash_id": "photo-1560185893-a55cbc8c57e8",
+  "source": "https://unsplash.com/photos/1560185893-a55cbc8c57e8",
+  "source_url": "https://images.unsplash.com/photo-1560185893-a55cbc8c57e8",
+  "variants": {
+   "d": {
+    "file": "assets/images/bedroom-grey-rug-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bedroom-grey-rug-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bedroom-grey-rug-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "dining-kitchen-bench",
+  "alt": "Kitchen dining table with white shell chairs",
+  "categories": [
+   "dining",
+   "kitchen"
+  ],
+  "unsplash_id": "photo-1560440021-33f9b867899d",
+  "source": "https://unsplash.com/photos/1560440021-33f9b867899d",
+  "source_url": "https://images.unsplash.com/photo-1560440021-33f9b867899d",
+  "variants": {
+   "d": {
+    "file": "assets/images/dining-kitchen-bench-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/dining-kitchen-bench-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/dining-kitchen-bench-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-soft-sage",
+  "alt": "Soft living room with sage throw and wooden side tables",
+  "categories": [
+   "living"
+  ],
+  "unsplash_id": "photo-1583847268964-b28dc8f51f92",
+  "source": "https://unsplash.com/photos/1583847268964-b28dc8f51f92",
+  "source_url": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-soft-sage-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-soft-sage-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-soft-sage-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bedroom-classic-white",
+  "alt": "Classic white bedroom with panelled wall",
+  "categories": [
+   "bedroom",
+   "wall"
+  ],
+  "unsplash_id": "photo-1588046130717-0eb0c9a3ba15",
+  "source": "https://unsplash.com/photos/1588046130717-0eb0c9a3ba15",
+  "source_url": "https://images.unsplash.com/photo-1588046130717-0eb0c9a3ba15",
+  "variants": {
+   "d": {
+    "file": "assets/images/bedroom-classic-white-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bedroom-classic-white-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bedroom-classic-white-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-tan-sectional",
+  "alt": "Tan sectional sofa with arched mirror",
+  "categories": [
+   "living",
+   "style"
+  ],
+  "unsplash_id": "photo-1616047006789-b7af5afb8c20",
+  "source": "https://unsplash.com/photos/1616047006789-b7af5afb8c20",
+  "source_url": "https://images.unsplash.com/photo-1616047006789-b7af5afb8c20",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-tan-sectional-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-tan-sectional-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-tan-sectional-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "kitchen-island-white-oak",
+  "alt": "White and oak modular kitchen with island seating",
+  "categories": [
+   "kitchen"
+  ],
+  "unsplash_id": "photo-1600585152220-90363fe7e115",
+  "source": "https://unsplash.com/photos/1600585152220-90363fe7e115",
+  "source_url": "https://images.unsplash.com/photo-1600585152220-90363fe7e115",
+  "variants": {
+   "d": {
+    "file": "assets/images/kitchen-island-white-oak-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/kitchen-island-white-oak-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/kitchen-island-white-oak-m.webp",
+    "width": 720,
+    "height": 900
+   },
+   "p": {
+    "file": "assets/images/kitchen-island-white-oak-p.webp",
+    "width": 720,
+    "height": 1280
+   }
+  }
+ },
+ {
+  "slug": "pooja-floating-ledge",
+  "alt": "Floating timber ledge with a single plant, suited to a compact prayer niche",
+  "categories": [
+   "pooja"
+  ],
+  "unsplash_id": "photo-1530018607912-eff2daa1bac4",
+  "source": "https://unsplash.com/photos/1530018607912-eff2daa1bac4",
+  "source_url": "https://images.unsplash.com/photo-1530018607912-eff2daa1bac4",
+  "variants": {
+   "d": {
+    "file": "assets/images/pooja-floating-ledge-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/pooja-floating-ledge-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/pooja-floating-ledge-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "kitchen-grand-island",
+  "alt": "Grand white kitchen island with lantern pendants",
+  "categories": [
+   "kitchen",
+   "lights"
+  ],
+  "unsplash_id": "photo-1507089947368-19c1da9775ae",
+  "source": "https://unsplash.com/photos/1507089947368-19c1da9775ae",
+  "source_url": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae",
+  "variants": {
+   "d": {
+    "file": "assets/images/kitchen-grand-island-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/kitchen-grand-island-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/kitchen-grand-island-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "planning-blueprint",
+  "alt": "Architect drafting on a blueprint",
+  "categories": [
+   "planning",
+   "process"
+  ],
+  "unsplash_id": "photo-1503387762-592deb58ef4e",
+  "source": "https://unsplash.com/photos/1503387762-592deb58ef4e",
+  "source_url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e",
+  "variants": {
+   "d": {
+    "file": "assets/images/planning-blueprint-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/planning-blueprint-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/planning-blueprint-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-rattan-pendant",
+  "alt": "Entry lounge with rattan pendant and round mirror",
+  "categories": [
+   "living",
+   "lights",
+   "wall"
+  ],
+  "unsplash_id": "photo-1618219908412-a29a1bb7b86e",
+  "source": "https://unsplash.com/photos/1618219908412-a29a1bb7b86e",
+  "source_url": "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-rattan-pendant-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-rattan-pendant-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-rattan-pendant-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-green-art",
+  "alt": "Green feature wall with art and velvet chair",
+  "categories": [
+   "wallpaper",
+   "living",
+   "painting"
+  ],
+  "unsplash_id": "photo-1618219944342-824e40a13285",
+  "source": "https://unsplash.com/photos/1618219944342-824e40a13285",
+  "source_url": "https://images.unsplash.com/photo-1618219944342-824e40a13285",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-green-art-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-green-art-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-green-art-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-terracotta-accents",
+  "alt": "Living room with terracotta screen and bay windows",
+  "categories": [
+   "living",
+   "style"
+  ],
+  "unsplash_id": "photo-1618221639244-c1a8502c0eb9",
+  "source": "https://unsplash.com/photos/1618221639244-c1a8502c0eb9",
+  "source_url": "https://images.unsplash.com/photo-1618221639244-c1a8502c0eb9",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-terracotta-accents-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-terracotta-accents-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-terracotta-accents-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-shelving-plants",
+  "alt": "Living room with metal shelving and leather lounge chair",
+  "categories": [
+   "living",
+   "style"
+  ],
+  "unsplash_id": "photo-1615875605825-5eb9bb5d52ac",
+  "source": "https://unsplash.com/photos/1615875605825-5eb9bb5d52ac",
+  "source_url": "https://images.unsplash.com/photo-1615875605825-5eb9bb5d52ac",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-shelving-plants-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-shelving-plants-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-shelving-plants-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-leather-sofa",
+  "alt": "Leather sofa below eclectic gallery wall",
+  "categories": [
+   "living",
+   "wall"
+  ],
+  "unsplash_id": "photo-1615876234886-fd9a39fda97f",
+  "source": "https://unsplash.com/photos/1615876234886-fd9a39fda97f",
+  "source_url": "https://images.unsplash.com/photo-1615876234886-fd9a39fda97f",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-leather-sofa-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-leather-sofa-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-leather-sofa-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bedroom-sideboard",
+  "alt": "Bedroom sideboard with round mirror and plant",
+  "categories": [
+   "bedroom",
+   "wardrobe"
+  ],
+  "unsplash_id": "photo-1556020685-ae41abfc9365",
+  "source": "https://unsplash.com/photos/1556020685-ae41abfc9365",
+  "source_url": "https://images.unsplash.com/photo-1556020685-ae41abfc9365",
+  "variants": {
+   "d": {
+    "file": "assets/images/bedroom-sideboard-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bedroom-sideboard-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bedroom-sideboard-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-pink-chairs",
+  "alt": "Living room with blush chairs and macrame wall hanging",
+  "categories": [
+   "living",
+   "style"
+  ],
+  "unsplash_id": "photo-1556228453-efd6c1ff04f6",
+  "source": "https://unsplash.com/photos/1556228453-efd6c1ff04f6",
+  "source_url": "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-pink-chairs-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-pink-chairs-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-pink-chairs-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "exterior-modern-villa",
+  "alt": "Modern villa exterior with timber cladding",
+  "categories": [
+   "exterior",
+   "cladding"
+  ],
+  "unsplash_id": "photo-1600047509358-9dc75507daeb",
+  "source": "https://unsplash.com/photos/1600047509358-9dc75507daeb",
+  "source_url": "https://images.unsplash.com/photo-1600047509358-9dc75507daeb",
+  "variants": {
+   "d": {
+    "file": "assets/images/exterior-modern-villa-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/exterior-modern-villa-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/exterior-modern-villa-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "exterior-night-villa",
+  "alt": "Villa exterior lit at dusk",
+  "categories": [
+   "exterior",
+   "lights"
+  ],
+  "unsplash_id": "photo-1600585153490-76fb20a32601",
+  "source": "https://unsplash.com/photos/1600585153490-76fb20a32601",
+  "source_url": "https://images.unsplash.com/photo-1600585153490-76fb20a32601",
+  "variants": {
+   "d": {
+    "file": "assets/images/exterior-night-villa-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/exterior-night-villa-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/exterior-night-villa-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "kitchen-minimal-white",
+  "alt": "Minimal white kitchen with oak tall unit",
+  "categories": [
+   "kitchen"
+  ],
+  "unsplash_id": "photo-1600607686527-6fb886090705",
+  "source": "https://unsplash.com/photos/1600607686527-6fb886090705",
+  "source_url": "https://images.unsplash.com/photo-1600607686527-6fb886090705",
+  "variants": {
+   "d": {
+    "file": "assets/images/kitchen-minimal-white-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/kitchen-minimal-white-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/kitchen-minimal-white-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bath-timber-vanity",
+  "alt": "Bathroom with timber vanity and garden view",
+  "categories": [
+   "bathroom",
+   "plumbing"
+  ],
+  "unsplash_id": "photo-1600607688066-890987f18a86",
+  "source": "https://unsplash.com/photos/1600607688066-890987f18a86",
+  "source_url": "https://images.unsplash.com/photo-1600607688066-890987f18a86",
+  "variants": {
+   "d": {
+    "file": "assets/images/bath-timber-vanity-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bath-timber-vanity-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bath-timber-vanity-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-dining-sliding",
+  "alt": "Open living and dining with sliding glass doors",
+  "categories": [
+   "dining",
+   "glazing",
+   "door"
+  ],
+  "unsplash_id": "photo-1604014237800-1c9102c219da",
+  "source": "https://unsplash.com/photos/1604014237800-1c9102c219da",
+  "source_url": "https://images.unsplash.com/photo-1604014237800-1c9102c219da",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-dining-sliding-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-dining-sliding-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-dining-sliding-m.webp",
+    "width": 720,
+    "height": 900
+   },
+   "p": {
+    "file": "assets/images/living-dining-sliding-p.webp",
+    "width": 720,
+    "height": 1280
+   }
+  }
+ },
+ {
+  "slug": "living-navy-wall",
+  "alt": "Navy wall living room with tan leather sofa",
+  "categories": [
+   "living",
+   "painting"
+  ],
+  "unsplash_id": "photo-1615971677499-5467cbab01c0",
+  "source": "https://unsplash.com/photos/1615971677499-5467cbab01c0",
+  "source_url": "https://images.unsplash.com/photo-1615971677499-5467cbab01c0",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-navy-wall-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-navy-wall-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-navy-wall-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "hotel-room-grey",
+  "alt": "Hotel guest room with upholstered headboard",
+  "categories": [
+   "commercial",
+   "hospitality"
+  ],
+  "unsplash_id": "photo-1631049307264-da0ec9d70304",
+  "source": "https://unsplash.com/photos/1631049307264-da0ec9d70304",
+  "source_url": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304",
+  "variants": {
+   "d": {
+    "file": "assets/images/hotel-room-grey-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/hotel-room-grey-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/hotel-room-grey-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "hotel-room-dark-timber",
+  "alt": "Boutique hotel room with dark timber panels",
+  "categories": [
+   "commercial",
+   "hospitality",
+   "wall"
+  ],
+  "unsplash_id": "photo-1566665797739-1674de7a421a",
+  "source": "https://unsplash.com/photos/1566665797739-1674de7a421a",
+  "source_url": "https://images.unsplash.com/photo-1566665797739-1674de7a421a",
+  "variants": {
+   "d": {
+    "file": "assets/images/hotel-room-dark-timber-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/hotel-room-dark-timber-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/hotel-room-dark-timber-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "hotel-suite-sunlit",
+  "alt": "Sunlit resort suite with timber floor",
+  "categories": [
+   "commercial",
+   "hospitality",
+   "flooring"
+  ],
+  "unsplash_id": "photo-1582719478250-c89cae4dc85b",
+  "source": "https://unsplash.com/photos/1582719478250-c89cae4dc85b",
+  "source_url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+  "variants": {
+   "d": {
+    "file": "assets/images/hotel-suite-sunlit-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/hotel-suite-sunlit-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/hotel-suite-sunlit-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "hotel-pool-dusk",
+  "alt": "Resort pool and pavilion at dusk",
+  "categories": [
+   "commercial",
+   "hospitality"
+  ],
+  "unsplash_id": "photo-1571896349842-33c89424de2d",
+  "source": "https://unsplash.com/photos/1571896349842-33c89424de2d",
+  "source_url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d",
+  "variants": {
+   "d": {
+    "file": "assets/images/hotel-pool-dusk-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/hotel-pool-dusk-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/hotel-pool-dusk-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "restaurant-dark-dining",
+  "alt": "Restaurant dining hall with dark timber and pendant lights",
+  "categories": [
+   "commercial",
+   "restaurant",
+   "lights"
+  ],
+  "unsplash_id": "photo-1517248135467-4c7edcad34c4",
+  "source": "https://unsplash.com/photos/1517248135467-4c7edcad34c4",
+  "source_url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+  "variants": {
+   "d": {
+    "file": "assets/images/restaurant-dark-dining-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/restaurant-dark-dining-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/restaurant-dark-dining-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "cafe-industrial",
+  "alt": "Industrial cafe with mezzanine and diamond-pattern ceiling",
+  "categories": [
+   "commercial",
+   "restaurant",
+   "false-ceiling"
+  ],
+  "unsplash_id": "photo-1555396273-367ea4eb4db5",
+  "source": "https://unsplash.com/photos/1555396273-367ea4eb4db5",
+  "source_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5",
+  "variants": {
+   "d": {
+    "file": "assets/images/cafe-industrial-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/cafe-industrial-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/cafe-industrial-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "retail-store-display",
+  "alt": "Retail showroom with pendant lights and display tables",
+  "categories": [
+   "commercial",
+   "retail",
+   "lights"
+  ],
+  "unsplash_id": "photo-1441986300917-64674bd600d8",
+  "source": "https://unsplash.com/photos/1441986300917-64674bd600d8",
+  "source_url": "https://images.unsplash.com/photo-1441986300917-64674bd600d8",
+  "variants": {
+   "d": {
+    "file": "assets/images/retail-store-display-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/retail-store-display-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/retail-store-display-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "retail-clothing-rails",
+  "alt": "Boutique clothing rails with open shelving",
+  "categories": [
+   "commercial",
+   "retail",
+   "wardrobe"
+  ],
+  "unsplash_id": "photo-1567401893414-76b7b1e5a7a5",
+  "source": "https://unsplash.com/photos/1567401893414-76b7b1e5a7a5",
+  "source_url": "https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5",
+  "variants": {
+   "d": {
+    "file": "assets/images/retail-clothing-rails-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/retail-clothing-rails-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/retail-clothing-rails-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-sage-console",
+  "alt": "Sage living space with timber console and round mirror",
+  "categories": [
+   "living",
+   "wall"
+  ],
+  "unsplash_id": "photo-1616046229478-9901c5536a45",
+  "source": "https://unsplash.com/photos/1616046229478-9901c5536a45",
+  "source_url": "https://images.unsplash.com/photo-1616046229478-9901c5536a45",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-sage-console-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-sage-console-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-sage-console-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bedroom-crystal-pendant",
+  "alt": "Bedroom with crystal pendant and framed art pair",
+  "categories": [
+   "bedroom",
+   "lights"
+  ],
+  "unsplash_id": "photo-1617098900591-3f90928e8c54",
+  "source": "https://unsplash.com/photos/1617098900591-3f90928e8c54",
+  "source_url": "https://images.unsplash.com/photo-1617098900591-3f90928e8c54",
+  "variants": {
+   "d": {
+    "file": "assets/images/bedroom-crystal-pendant-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bedroom-crystal-pendant-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bedroom-crystal-pendant-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-glass-wall",
+  "alt": "Living room with full-width glazing to the garden",
+  "categories": [
+   "living",
+   "glazing"
+  ],
+  "unsplash_id": "photo-1600585154084-4e5fe7c39198",
+  "source": "https://unsplash.com/photos/1600585154084-4e5fe7c39198",
+  "source_url": "https://images.unsplash.com/photo-1600585154084-4e5fe7c39198",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-glass-wall-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-glass-wall-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-glass-wall-m.webp",
+    "width": 720,
+    "height": 900
+   },
+   "p": {
+    "file": "assets/images/living-glass-wall-p.webp",
+    "width": 720,
+    "height": 1280
+   }
+  }
+ },
+ {
+  "slug": "living-coffered-ceiling",
+  "alt": "Living room with coffered false ceiling and built-in shelves",
+  "categories": [
+   "false-ceiling",
+   "living",
+   "tv"
+  ],
+  "unsplash_id": "photo-1598928506311-c55ded91a20c",
+  "source": "https://unsplash.com/photos/1598928506311-c55ded91a20c",
+  "source_url": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-coffered-ceiling-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-coffered-ceiling-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-coffered-ceiling-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "tv-floating-shelves",
+  "alt": "Floating timber TV unit with wall shelves",
+  "categories": [
+   "tv",
+   "wall"
+  ],
+  "unsplash_id": "photo-1594026112284-02bb6f3352fe",
+  "source": "https://unsplash.com/photos/1594026112284-02bb6f3352fe",
+  "source_url": "https://images.unsplash.com/photo-1594026112284-02bb6f3352fe",
+  "variants": {
+   "d": {
+    "file": "assets/images/tv-floating-shelves-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/tv-floating-shelves-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/tv-floating-shelves-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "wall-styled-console",
+  "alt": "Styled console with curated gallery wall",
+  "categories": [
+   "wall",
+   "pooja"
+  ],
+  "unsplash_id": "photo-1618220048045-10a6dbdf83e0",
+  "source": "https://unsplash.com/photos/1618220048045-10a6dbdf83e0",
+  "source_url": "https://images.unsplash.com/photo-1618220048045-10a6dbdf83e0",
+  "variants": {
+   "d": {
+    "file": "assets/images/wall-styled-console-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/wall-styled-console-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/wall-styled-console-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "outdoor-balcony-lounge",
+  "alt": "Balcony lounge with planters and lantern lighting",
+  "categories": [
+   "outdoor"
+  ],
+  "unsplash_id": "photo-1616593969747-4797dc75033e",
+  "source": "https://unsplash.com/photos/1616593969747-4797dc75033e",
+  "source_url": "https://images.unsplash.com/photo-1616593969747-4797dc75033e",
+  "variants": {
+   "d": {
+    "file": "assets/images/outdoor-balcony-lounge-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/outdoor-balcony-lounge-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/outdoor-balcony-lounge-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bedroom-gallery-bench",
+  "alt": "Bedroom with gallery wall and timber bench",
+  "categories": [
+   "bedroom",
+   "wall"
+  ],
+  "unsplash_id": "photo-1616486029423-aaa4789e8c9a",
+  "source": "https://unsplash.com/photos/1616486029423-aaa4789e8c9a",
+  "source_url": "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a",
+  "variants": {
+   "d": {
+    "file": "assets/images/bedroom-gallery-bench-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bedroom-gallery-bench-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bedroom-gallery-bench-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bedroom-tufted-headboard",
+  "alt": "Bedroom with tufted headboard and patterned side tables",
+  "categories": [
+   "bedroom"
+  ],
+  "unsplash_id": "photo-1505693416388-ac5ce068fe85",
+  "source": "https://unsplash.com/photos/1505693416388-ac5ce068fe85",
+  "source_url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+  "variants": {
+   "d": {
+    "file": "assets/images/bedroom-tufted-headboard-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bedroom-tufted-headboard-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bedroom-tufted-headboard-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bedroom-green-wall",
+  "alt": "Bedroom with green vertical-garden feature wall",
+  "categories": [
+   "bedroom",
+   "wallpaper",
+   "wall"
+  ],
+  "unsplash_id": "photo-1560067174-c5a3a8f37060",
+  "source": "https://unsplash.com/photos/1560067174-c5a3a8f37060",
+  "source_url": "https://images.unsplash.com/photo-1560067174-c5a3a8f37060",
+  "variants": {
+   "d": {
+    "file": "assets/images/bedroom-green-wall-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bedroom-green-wall-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bedroom-green-wall-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "kitchen-grey-island",
+  "alt": "White kitchen with grey island and pendant lights",
+  "categories": [
+   "kitchen"
+  ],
+  "unsplash_id": "photo-1565183928294-7063f23ce0f8",
+  "source": "https://unsplash.com/photos/1565183928294-7063f23ce0f8",
+  "source_url": "https://images.unsplash.com/photo-1565183928294-7063f23ce0f8",
+  "variants": {
+   "d": {
+    "file": "assets/images/kitchen-grey-island-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/kitchen-grey-island-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/kitchen-grey-island-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "tv-timber-media-wall",
+  "alt": "Timber media wall with TV and linear fireplace",
+  "categories": [
+   "tv",
+   "wall",
+   "living"
+  ],
+  "unsplash_id": "photo-1600566753104-685f4f24cb4d",
+  "source": "https://unsplash.com/photos/1600566753104-685f4f24cb4d",
+  "source_url": "https://images.unsplash.com/photo-1600566753104-685f4f24cb4d",
+  "variants": {
+   "d": {
+    "file": "assets/images/tv-timber-media-wall-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/tv-timber-media-wall-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/tv-timber-media-wall-m.webp",
+    "width": 720,
+    "height": 900
+   },
+   "p": {
+    "file": "assets/images/tv-timber-media-wall-p.webp",
+    "width": 720,
+    "height": 1280
+   }
+  }
+ },
+ {
+  "slug": "bath-round-mirror",
+  "alt": "Grey bathroom with round backlit mirror and black fittings",
+  "categories": [
+   "bathroom",
+   "plumbing",
+   "lights"
+  ],
+  "unsplash_id": "photo-1604709177225-055f99402ea3",
+  "source": "https://unsplash.com/photos/1604709177225-055f99402ea3",
+  "source_url": "https://images.unsplash.com/photo-1604709177225-055f99402ea3",
+  "variants": {
+   "d": {
+    "file": "assets/images/bath-round-mirror-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bath-round-mirror-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bath-round-mirror-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-teal-chairs",
+  "alt": "Living room with teal chairs and track lighting",
+  "categories": [
+   "living",
+   "lights"
+  ],
+  "unsplash_id": "photo-1595846519845-68e298c2edd8",
+  "source": "https://unsplash.com/photos/1595846519845-68e298c2edd8",
+  "source_url": "https://images.unsplash.com/photo-1595846519845-68e298c2edd8",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-teal-chairs-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-teal-chairs-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-teal-chairs-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-woven-pendants",
+  "alt": "Living room with woven pendant lamps",
+  "categories": [
+   "living",
+   "lights"
+  ],
+  "unsplash_id": "photo-1615529182904-14819c35db37",
+  "source": "https://unsplash.com/photos/1615529182904-14819c35db37",
+  "source_url": "https://images.unsplash.com/photo-1615529182904-14819c35db37",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-woven-pendants-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-woven-pendants-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-woven-pendants-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-teal-wall",
+  "alt": "Teal feature wall living room with gallery frames",
+  "categories": [
+   "living",
+   "wallpaper",
+   "painting"
+  ],
+  "unsplash_id": "photo-1615873968403-89e068629265",
+  "source": "https://unsplash.com/photos/1615873968403-89e068629265",
+  "source_url": "https://images.unsplash.com/photo-1615873968403-89e068629265",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-teal-wall-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-teal-wall-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-teal-wall-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bedroom-tall-headboard",
+  "alt": "Bedroom with tall upholstered headboard",
+  "categories": [
+   "bedroom"
+  ],
+  "unsplash_id": "photo-1582582621959-48d27397dc69",
+  "source": "https://unsplash.com/photos/1582582621959-48d27397dc69",
+  "source_url": "https://images.unsplash.com/photo-1582582621959-48d27397dc69",
+  "variants": {
+   "d": {
+    "file": "assets/images/bedroom-tall-headboard-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bedroom-tall-headboard-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bedroom-tall-headboard-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "bedroom-grey-skylight",
+  "alt": "Bright bedroom with recessed lights",
+  "categories": [
+   "bedroom",
+   "false-ceiling"
+  ],
+  "unsplash_id": "photo-1574873215043-44119461cb3b",
+  "source": "https://unsplash.com/photos/1574873215043-44119461cb3b",
+  "source_url": "https://images.unsplash.com/photo-1574873215043-44119461cb3b",
+  "variants": {
+   "d": {
+    "file": "assets/images/bedroom-grey-skylight-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bedroom-grey-skylight-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bedroom-grey-skylight-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "outdoor-deck-aerial",
+  "alt": "Aerial view of a timber deck with lounge chairs",
+  "categories": [
+   "outdoor"
+  ],
+  "unsplash_id": "photo-1617850687395-620757feb1f3",
+  "source": "https://unsplash.com/photos/1617850687395-620757feb1f3",
+  "source_url": "https://images.unsplash.com/photo-1617850687395-620757feb1f3",
+  "variants": {
+   "d": {
+    "file": "assets/images/outdoor-deck-aerial-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/outdoor-deck-aerial-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/outdoor-deck-aerial-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-blue-sectional",
+  "alt": "Blue sectional sofa with orange cushions",
+  "categories": [
+   "living"
+  ],
+  "unsplash_id": "photo-1599619351208-3e6c839d6828",
+  "source": "https://unsplash.com/photos/1599619351208-3e6c839d6828",
+  "source_url": "https://images.unsplash.com/photo-1599619351208-3e6c839d6828",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-blue-sectional-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-blue-sectional-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-blue-sectional-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "crockery-glass-cabinet",
+  "alt": "Glass-fronted crockery cabinet with bar counter",
+  "categories": [
+   "crockery",
+   "kitchen",
+   "dining"
+  ],
+  "unsplash_id": "photo-1622372738946-62e02505feb3",
+  "source": "https://unsplash.com/photos/1622372738946-62e02505feb3",
+  "source_url": "https://images.unsplash.com/photo-1622372738946-62e02505feb3",
+  "variants": {
+   "d": {
+    "file": "assets/images/crockery-glass-cabinet-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/crockery-glass-cabinet-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/crockery-glass-cabinet-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "dining-garden-view",
+  "alt": "Dining room opening to a garden through glass doors",
+  "categories": [
+   "dining",
+   "glazing",
+   "lights"
+  ],
+  "unsplash_id": "photo-1604578762246-41134e37f9cc",
+  "source": "https://unsplash.com/photos/1604578762246-41134e37f9cc",
+  "source_url": "https://images.unsplash.com/photo-1604578762246-41134e37f9cc",
+  "variants": {
+   "d": {
+    "file": "assets/images/dining-garden-view-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/dining-garden-view-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/dining-garden-view-m.webp",
+    "width": 720,
+    "height": 900
+   },
+   "p": {
+    "file": "assets/images/dining-garden-view-p.webp",
+    "width": 720,
+    "height": 1280
+   }
+  }
+ },
+ {
+  "slug": "bedroom-blue-wall",
+  "alt": "Blue accent-wall bedroom with woven pendant",
+  "categories": [
+   "bedroom",
+   "painting"
+  ],
+  "unsplash_id": "photo-1618221118493-9cfa1a1c00da",
+  "source": "https://unsplash.com/photos/1618221118493-9cfa1a1c00da",
+  "source_url": "https://images.unsplash.com/photo-1618221118493-9cfa1a1c00da",
+  "variants": {
+   "d": {
+    "file": "assets/images/bedroom-blue-wall-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/bedroom-blue-wall-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/bedroom-blue-wall-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "living-white-airy",
+  "alt": "Airy white living room with sculptural chairs",
+  "categories": [
+   "living"
+  ],
+  "unsplash_id": "photo-1618221710640-c0eaaa2adb49",
+  "source": "https://unsplash.com/photos/1618221710640-c0eaaa2adb49",
+  "source_url": "https://images.unsplash.com/photo-1618221710640-c0eaaa2adb49",
+  "variants": {
+   "d": {
+    "file": "assets/images/living-white-airy-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/living-white-airy-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/living-white-airy-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "wardrobe-mirrored-sliding",
+  "alt": "Bedroom with mirrored sliding wardrobe",
+  "categories": [
+   "wardrobe",
+   "bedroom",
+   "door"
+  ],
+  "unsplash_id": "photo-1631049035182-249067d7618e",
+  "source": "https://unsplash.com/photos/1631049035182-249067d7618e",
+  "source_url": "https://images.unsplash.com/photo-1631049035182-249067d7618e",
+  "variants": {
+   "d": {
+    "file": "assets/images/wardrobe-mirrored-sliding-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/wardrobe-mirrored-sliding-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/wardrobe-mirrored-sliding-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "office-collab-lounge",
+  "alt": "Collaborative office lounge with presentation board",
+  "categories": [
+   "office",
+   "video-conf"
+  ],
+  "unsplash_id": "photo-1557804506-669a67965ba0",
+  "source": "https://unsplash.com/photos/1557804506-669a67965ba0",
+  "source_url": "https://images.unsplash.com/photo-1557804506-669a67965ba0",
+  "variants": {
+   "d": {
+    "file": "assets/images/office-collab-lounge-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/office-collab-lounge-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/office-collab-lounge-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ },
+ {
+  "slug": "exterior-angled-roof",
+  "alt": "Contemporary home exterior with angled roof",
+  "categories": [
+   "exterior"
+  ],
+  "unsplash_id": "photo-1600566753190-17f0baa2a6c3",
+  "source": "https://unsplash.com/photos/1600566753190-17f0baa2a6c3",
+  "source_url": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3",
+  "variants": {
+   "d": {
+    "file": "assets/images/exterior-angled-roof-d.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "t": {
+    "file": "assets/images/exterior-angled-roof-t.webp",
+    "width": 1024,
+    "height": 768
+   },
+   "m": {
+    "file": "assets/images/exterior-angled-roof-m.webp",
+    "width": 720,
+    "height": 900
+   }
+  }
+ }
+]

@@ -1,0 +1,453 @@
+{
+ "slots": {
+  "hero": {
+   "d": [
+    1600,
+    900
+   ],
+   "t": [
+    1024,
+    768
+   ],
+   "m": [
+    720,
+    900
+   ],
+   "p": [
+    720,
+    1280
+   ]
+  },
+  "wide": {
+   "d": [
+    1600,
+    900
+   ],
+   "t": [
+    1024,
+    768
+   ],
+   "m": [
+    720,
+    900
+   ]
+  },
+  "card": {
+   "t": [
+    1024,
+    768
+   ],
+   "m": [
+    720,
+    900
+   ]
+  }
+ },
+ "pages": [
+  {
+   "path": "",
+   "key": "home",
+   "title": "Home"
+  },
+  {
+   "path": "about/",
+   "key": "about",
+   "title": "About Us"
+  },
+  {
+   "path": "process/",
+   "key": "process",
+   "title": "Our Process"
+  },
+  {
+   "path": "team/",
+   "key": "team",
+   "title": "Our Team"
+  },
+  {
+   "path": "team/lead-designer/",
+   "key": "team/lead-designer",
+   "title": "Lead Designer"
+  },
+  {
+   "path": "testimonials/",
+   "key": "testimonials",
+   "title": "Testimonials"
+  },
+  {
+   "path": "pricing/",
+   "key": "pricing",
+   "title": "Pricing"
+  },
+  {
+   "path": "faq/",
+   "key": "faq",
+   "title": "FAQ"
+  },
+  {
+   "path": "service-areas/",
+   "key": "service-areas",
+   "title": "Service Areas"
+  },
+  {
+   "path": "contact/",
+   "key": "contact",
+   "title": "Contact Us"
+  },
+  {
+   "path": "services/",
+   "key": "services",
+   "title": "Interior Design Services in Chennai"
+  },
+  {
+   "path": "services/home-interior/",
+   "key": "services/home-interior",
+   "title": "Home Interior Services in Chennai"
+  },
+  {
+   "path": "services/home-interior/interior-style/",
+   "key": "services/home-interior/interior-style",
+   "title": "Interior Style in Chennai"
+  },
+  {
+   "path": "services/home-interior/wardrobes-and-loft/",
+   "key": "services/home-interior/wardrobes-and-loft",
+   "title": "Wardrobes and Loft in Chennai"
+  },
+  {
+   "path": "services/home-interior/crockery-unit/",
+   "key": "services/home-interior/crockery-unit",
+   "title": "Crockery Unit in Chennai"
+  },
+  {
+   "path": "services/home-interior/living-room-interior/",
+   "key": "services/home-interior/living-room-interior",
+   "title": "Living Room Interior in Chennai"
+  },
+  {
+   "path": "services/home-interior/electrical-and-plumbing-work/",
+   "key": "services/home-interior/electrical-and-plumbing-work",
+   "title": "Electrical and Plumbing Work in Chennai"
+  },
+  {
+   "path": "services/home-interior/bathroom-interior/",
+   "key": "services/home-interior/bathroom-interior",
+   "title": "Bathroom Interior in Chennai"
+  },
+  {
+   "path": "services/home-interior/wallpaper-design/",
+   "key": "services/home-interior/wallpaper-design",
+   "title": "WallPaper Design in Chennai"
+  },
+  {
+   "path": "services/home-interior/modular-kitchen-design/",
+   "key": "services/home-interior/modular-kitchen-design",
+   "title": "Modular Kitchen Design in Chennai"
+  },
+  {
+   "path": "services/home-interior/tv-unit/",
+   "key": "services/home-interior/tv-unit",
+   "title": "TV Unit in Chennai"
+  },
+  {
+   "path": "services/home-interior/outdoor-utility-area-space-planning/",
+   "key": "services/home-interior/outdoor-utility-area-space-planning",
+   "title": "Outdoor Utility Area Space Planning in Chennai"
+  },
+  {
+   "path": "services/home-interior/dining-room-interior/",
+   "key": "services/home-interior/dining-room-interior",
+   "title": "Dining Room Interior in Chennai"
+  },
+  {
+   "path": "services/home-interior/bed-room-interior/",
+   "key": "services/home-interior/bed-room-interior",
+   "title": "Bed Room Interior in Chennai"
+  },
+  {
+   "path": "services/home-interior/indoor-space-planning/",
+   "key": "services/home-interior/indoor-space-planning",
+   "title": "Indoor Space Planning in Chennai"
+  },
+  {
+   "path": "services/home-interior/home-painting-services/",
+   "key": "services/home-interior/home-painting-services",
+   "title": "Home Painting Services in Chennai"
+  },
+  {
+   "path": "services/office-interior/",
+   "key": "services/office-interior",
+   "title": "Office Interior Services in Chennai"
+  },
+  {
+   "path": "services/office-interior/glazing-cladding/",
+   "key": "services/office-interior/glazing-cladding",
+   "title": "Glazing Cladding for Offices in Chennai"
+  },
+  {
+   "path": "services/office-interior/false-ceiling/",
+   "key": "services/office-interior/false-ceiling",
+   "title": "False Ceiling for Offices in Chennai"
+  },
+  {
+   "path": "services/office-interior/flooring-designs/",
+   "key": "services/office-interior/flooring-designs",
+   "title": "Flooring Designs for Offices in Chennai"
+  },
+  {
+   "path": "services/office-interior/cctv/",
+   "key": "services/office-interior/cctv",
+   "title": "CCTV for Offices in Chennai"
+  },
+  {
+   "path": "services/office-interior/access-control-system/",
+   "key": "services/office-interior/access-control-system",
+   "title": "Access Control System for Offices in Chennai"
+  },
+  {
+   "path": "services/office-interior/havc-works/",
+   "key": "services/office-interior/havc-works",
+   "title": "HAVC Works for Offices in Chennai"
+  },
+  {
+   "path": "services/office-interior/door-system/",
+   "key": "services/office-interior/door-system",
+   "title": "Door System for Offices in Chennai"
+  },
+  {
+   "path": "services/office-interior/cabin-and-partitions/",
+   "key": "services/office-interior/cabin-and-partitions",
+   "title": "Cabin And Partitions for Offices in Chennai"
+  },
+  {
+   "path": "services/office-interior/wall-designs/",
+   "key": "services/office-interior/wall-designs",
+   "title": "Wall Designs for Offices in Chennai"
+  },
+  {
+   "path": "services/office-interior/fire-and-safety/",
+   "key": "services/office-interior/fire-and-safety",
+   "title": "Fire and Safety for Offices in Chennai"
+  },
+  {
+   "path": "services/office-interior/lights-works/",
+   "key": "services/office-interior/lights-works",
+   "title": "Lights Works for Offices in Chennai"
+  },
+  {
+   "path": "services/office-interior/network-control/",
+   "key": "services/office-interior/network-control",
+   "title": "Network Control for Offices in Chennai"
+  },
+  {
+   "path": "services/office-interior/video-conferencing-works/",
+   "key": "services/office-interior/video-conferencing-works",
+   "title": "Video Conferencing Works for Offices in Chennai"
+  },
+  {
+   "path": "services/commercial-interior/",
+   "key": "services/commercial-interior",
+   "title": "Commercial Interior Services in Chennai"
+  },
+  {
+   "path": "services/commercial-interior/glazing-cladding/",
+   "key": "services/commercial-interior/glazing-cladding",
+   "title": "Glazing Cladding for Commercial Spaces in Chennai"
+  },
+  {
+   "path": "services/commercial-interior/false-ceiling/",
+   "key": "services/commercial-interior/false-ceiling",
+   "title": "False Ceiling for Commercial Spaces in Chennai"
+  },
+  {
+   "path": "services/commercial-interior/flooring-designs/",
+   "key": "services/commercial-interior/flooring-designs",
+   "title": "Flooring Designs for Commercial Spaces in Chennai"
+  },
+  {
+   "path": "services/commercial-interior/cctv/",
+   "key": "services/commercial-interior/cctv",
+   "title": "CCTV for Commercial Spaces in Chennai"
+  },
+  {
+   "path": "services/commercial-interior/access-control-system/",
+   "key": "services/commercial-interior/access-control-system",
+   "title": "Access Control System for Commercial Spaces in Chennai"
+  },
+  {
+   "path": "services/commercial-interior/havc-works/",
+   "key": "services/commercial-interior/havc-works",
+   "title": "HAVC Works for Commercial Spaces in Chennai"
+  },
+  {
+   "path": "services/commercial-interior/door-system/",
+   "key": "services/commercial-interior/door-system",
+   "title": "Door System for Commercial Spaces in Chennai"
+  },
+  {
+   "path": "services/commercial-interior/cabin-and-partitions/",
+   "key": "services/commercial-interior/cabin-and-partitions",
+   "title": "Cabin And Partitions for Commercial Spaces in Chennai"
+  },
+  {
+   "path": "services/commercial-interior/wall-designs/",
+   "key": "services/commercial-interior/wall-designs",
+   "title": "Wall Designs for Commercial Spaces in Chennai"
+  },
+  {
+   "path": "services/commercial-interior/fire-and-safety/",
+   "key": "services/commercial-interior/fire-and-safety",
+   "title": "Fire and Safety for Commercial Spaces in Chennai"
+  },
+  {
+   "path": "services/commercial-interior/lights-works/",
+   "key": "services/commercial-interior/lights-works",
+   "title": "Lights Works for Commercial Spaces in Chennai"
+  },
+  {
+   "path": "services/commercial-interior/network-control/",
+   "key": "services/commercial-interior/network-control",
+   "title": "Network Control for Commercial Spaces in Chennai"
+  },
+  {
+   "path": "services/commercial-interior/video-conferencing-works/",
+   "key": "services/commercial-interior/video-conferencing-works",
+   "title": "Video Conferencing Works for Commercial Spaces in Chennai"
+  },
+  {
+   "path": "projects/",
+   "key": "projects",
+   "title": "Projects"
+  },
+  {
+   "path": "projects/courtyard-villa/",
+   "key": "projects/courtyard-villa",
+   "title": "Courtyard Villa"
+  },
+  {
+   "path": "projects/teak-terracotta-3bhk/",
+   "key": "projects/teak-terracotta-3bhk",
+   "title": "Teak and Terracotta 3BHK"
+  },
+  {
+   "path": "projects/minimal-white-2bhk/",
+   "key": "projects/minimal-white-2bhk",
+   "title": "Minimal White 2BHK"
+  },
+  {
+   "path": "projects/studio-workspace/",
+   "key": "projects/studio-workspace",
+   "title": "Studio Workspace"
+  },
+  {
+   "path": "projects/corporate-floor/",
+   "key": "projects/corporate-floor",
+   "title": "Corporate Floor"
+  },
+  {
+   "path": "projects/boutique-hospitality/",
+   "key": "projects/boutique-hospitality",
+   "title": "Boutique Hospitality"
+  },
+  {
+   "path": "portfolio/",
+   "key": "portfolio",
+   "title": "Portfolio by Room"
+  },
+  {
+   "path": "portfolio/modular-kitchen/",
+   "key": "portfolio/modular-kitchen",
+   "title": "Modular Kitchen Designs"
+  },
+  {
+   "path": "portfolio/pooja-shelves/",
+   "key": "portfolio/pooja-shelves",
+   "title": "Pooja Shelves Designs"
+  },
+  {
+   "path": "portfolio/wardrobe/",
+   "key": "portfolio/wardrobe",
+   "title": "Wardrobe Designs"
+  },
+  {
+   "path": "portfolio/living-room/",
+   "key": "portfolio/living-room",
+   "title": "Living Room Designs"
+  },
+  {
+   "path": "portfolio/bedroom/",
+   "key": "portfolio/bedroom",
+   "title": "Bedroom Designs"
+  },
+  {
+   "path": "portfolio/office/",
+   "key": "portfolio/office",
+   "title": "Office Designs"
+  },
+  {
+   "path": "portfolio/commercial/",
+   "key": "portfolio/commercial",
+   "title": "Commercial Designs"
+  },
+  {
+   "path": "gallery/",
+   "key": "gallery",
+   "title": "Gallery"
+  },
+  {
+   "path": "blog/",
+   "key": "blog",
+   "title": "Blog"
+  },
+  {
+   "path": "blog/modular-kitchen-layouts-for-indian-homes/",
+   "key": "blog/modular-kitchen-layouts-for-indian-homes",
+   "title": "Modular kitchen layouts for Indian homes"
+  },
+  {
+   "path": "blog/planning-a-pooja-unit/",
+   "key": "blog/planning-a-pooja-unit",
+   "title": "Planning a pooja unit in a modern home"
+  },
+  {
+   "path": "blog/wardrobe-planning-guide/",
+   "key": "blog/wardrobe-planning-guide",
+   "title": "A practical wardrobe planning guide"
+  },
+  {
+   "path": "blog/choosing-the-right-false-ceiling/",
+   "key": "blog/choosing-the-right-false-ceiling",
+   "title": "Choosing the right false ceiling"
+  },
+  {
+   "path": "privacy-policy/",
+   "key": "privacy-policy",
+   "title": "Privacy Policy"
+  },
+  {
+   "path": "terms-and-conditions/",
+   "key": "terms-and-conditions",
+   "title": "Terms and Conditions"
+  },
+  {
+   "path": "cookie-policy/",
+   "key": "cookie-policy",
+   "title": "Cookie Policy"
+  },
+  {
+   "path": "disclaimer/",
+   "key": "disclaimer",
+   "title": "Disclaimer"
+  },
+  {
+   "path": "refund-and-return-policy/",
+   "key": "refund-and-return-policy",
+   "title": "Refund and Return Policy"
+  },
+  {
+   "path": "sitemap/",
+   "key": "sitemap",
+   "title": "Sitemap"
+  }
+ ]
+}

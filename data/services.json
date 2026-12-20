@@ -1,0 +1,1113 @@
+[
+ {
+  "group": "Home Interior",
+  "group_slug": "home-interior",
+  "intro": "Complete home interiors for apartments, independent houses and villas, from modular kitchens to bedrooms and everything between.",
+  "url": "services/home-interior/",
+  "services": [
+   {
+    "name": "Interior Style",
+    "slug": "interior-style",
+    "url": "services/home-interior/interior-style/",
+    "summary": "A clear design language for your home, from contemporary Indian to warm minimal, Japandi and classic.",
+    "includes": [
+     "Style discovery session and mood boards",
+     "Colour, material and finish palette",
+     "Furniture and decor direction",
+     "Room-by-room style guide",
+     "3D visualisation of key spaces",
+     "Shopping and sourcing list"
+    ],
+    "faqs": [
+     {
+      "q": "How do I choose a style if I like many?",
+      "a": "We start with a short discovery session and mood boards, then narrow down to one palette that ties every room together."
+     },
+     {
+      "q": "Can my home mix traditional and modern elements?",
+      "a": "Yes. Many of our layouts combine carved wood, brass or jali details with clean modern lines."
+     }
+    ],
+    "image_tags": [
+     "style",
+     "living"
+    ]
+   },
+   {
+    "name": "Wardrobes and Loft",
+    "slug": "wardrobes-and-loft",
+    "url": "services/home-interior/wardrobes-and-loft/",
+    "summary": "Floor-to-ceiling wardrobes and loft storage planned around how you actually dress, store and live.",
+    "includes": [
+     "Hinged, sliding and walk-in wardrobe layouts",
+     "Loft units for seasonal storage",
+     "Internal drawers, trouser pull-outs and lockers",
+     "Laminate, acrylic, veneer and glass shutters",
+     "Soft-close hardware",
+     "Integrated mirror and dresser options"
+    ],
+    "faqs": [
+     {
+      "q": "Sliding or hinged shutters?",
+      "a": "Sliding saves floor space in compact bedrooms; hinged gives full access to the interior. We recommend after measuring your room."
+     },
+     {
+      "q": "What is a loft unit?",
+      "a": "A loft is the storage above the wardrobe up to the ceiling, ideal for suitcases and seasonal items."
+     }
+    ],
+    "image_tags": [
+     "wardrobe",
+     "bedroom"
+    ]
+   },
+   {
+    "name": "Crockery Unit",
+    "slug": "crockery-unit",
+    "url": "services/home-interior/crockery-unit/",
+    "summary": "Display and storage units that keep your everyday dinnerware and festive sets organised and on show.",
+    "includes": [
+     "Glass-front display cabinets",
+     "Concealed storage for bulk items",
+     "Bar and beverage counters",
+     "Profile lighting inside shelves",
+     "Drawer organisers for cutlery",
+     "Matching finish with dining furniture"
+    ],
+    "faqs": [
+     {
+      "q": "Where should a crockery unit go?",
+      "a": "Usually along a dining wall or between kitchen and dining, so plates move easily between the two."
+     },
+     {
+      "q": "Is glass safe for display shutters?",
+      "a": "We use toughened glass with aluminium profile frames for strength and a slim look."
+     }
+    ],
+    "image_tags": [
+     "crockery",
+     "dining"
+    ]
+   },
+   {
+    "name": "Living Room Interior",
+    "slug": "living-room-interior",
+    "url": "services/home-interior/living-room-interior/",
+    "summary": "Living rooms designed for gatherings, quiet evenings and everything in between.",
+    "includes": [
+     "Space planning and furniture layout",
+     "TV and media wall design",
+     "False ceiling and lighting plan",
+     "Feature walls and panelling",
+     "Soft furnishings and curtains",
+     "Decor and art styling"
+    ],
+    "faqs": [
+     {
+      "q": "How long does a living room take?",
+      "a": "Most living rooms take three to five weeks from design approval, depending on carpentry and ceiling work."
+     },
+     {
+      "q": "Can you work with my existing furniture?",
+      "a": "Yes. We plan around pieces you want to keep and suggest what to add."
+     }
+    ],
+    "image_tags": [
+     "living"
+    ]
+   },
+   {
+    "name": "Electrical and Plumbing Work",
+    "slug": "electrical-and-plumbing-work",
+    "url": "services/home-interior/electrical-and-plumbing-work/",
+    "summary": "Safe, neat and well-planned electrical and plumbing work that supports your new interiors.",
+    "includes": [
+     "Electrical load planning and rewiring",
+     "Switch, socket and lighting points",
+     "Concealed conduits and DB upgrades",
+     "Bathroom and kitchen plumbing",
+     "CPVC and UPVC pipework",
+     "Testing before handover"
+    ],
+    "faqs": [
+     {
+      "q": "Do you work with licensed electricians?",
+      "a": "Electrical work is carried out by qualified electricians and tested before handover."
+     },
+     {
+      "q": "Can plumbing be changed in an existing bathroom?",
+      "a": "Yes, with some tile and floor work. We plan it with the bathroom redesign to avoid redoing work."
+     }
+    ],
+    "image_tags": [
+     "electrical",
+     "plumbing"
+    ]
+   },
+   {
+    "name": "Bathroom Interior",
+    "slug": "bathroom-interior",
+    "url": "services/home-interior/bathroom-interior/",
+    "summary": "Bathrooms with smart layouts, easy-clean surfaces and fittings chosen to last.",
+    "includes": [
+     "Layout and wet and dry zoning",
+     "Tile and stone selection",
+     "Vanity units and mirror cabinets",
+     "Glass shower partitions",
+     "Sanitaryware and CP fittings",
+     "Waterproofing and ventilation"
+    ],
+    "faqs": [
+     {
+      "q": "What is wet and dry zoning?",
+      "a": "Separating the shower area from the rest of the bathroom with glass or level changes, so the floor stays dry."
+     },
+     {
+      "q": "Which tiles are easiest to maintain?",
+      "a": "Large-format matt tiles with fewer grout lines are easier to clean and less slippery."
+     }
+    ],
+    "image_tags": [
+     "bathroom"
+    ]
+   },
+   {
+    "name": "WallPaper Design",
+    "slug": "wallpaper-design",
+    "url": "services/home-interior/wallpaper-design/",
+    "summary": "Wallpapers and wall coverings that add pattern, texture and personality in a day.",
+    "includes": [
+     "Pattern and texture selection",
+     "Feature walls and full rooms",
+     "Washable and moisture-resistant papers",
+     "Custom printed murals",
+     "Surface preparation",
+     "Professional installation"
+    ],
+    "faqs": [
+     {
+      "q": "Does wallpaper suit the Indian climate?",
+      "a": "Yes, when you choose the right type. We recommend vinyl or non-woven papers for humid areas."
+     },
+     {
+      "q": "How long does wallpaper last?",
+      "a": "Good-quality wallpaper lasts many years with gentle cleaning."
+     }
+    ],
+    "image_tags": [
+     "wallpaper",
+     "wall"
+    ]
+   },
+   {
+    "name": "Modular Kitchen Design",
+    "slug": "modular-kitchen-design",
+    "url": "services/home-interior/modular-kitchen-design/",
+    "summary": "Modular kitchens planned around Indian cooking, with storage for every vessel, spice and appliance.",
+    "includes": [
+     "L, U, parallel and island layouts",
+     "Tall units and pantry pull-outs",
+     "Corner solutions and tandem drawers",
+     "Chimney, hob and built-in appliance planning",
+     "Quartz, granite and solid-surface counters",
+     "Water-resistant carcass materials"
+    ],
+    "faqs": [
+     {
+      "q": "Which material is best for kitchen cabinets?",
+      "a": "BWP plywood or water-resistant boards for carcass, with laminate, acrylic or PU finishes for shutters."
+     },
+     {
+      "q": "How long does a modular kitchen take?",
+      "a": "Typically four to six weeks after design sign-off, including manufacturing and installation."
+     }
+    ],
+    "image_tags": [
+     "kitchen"
+    ]
+   },
+   {
+    "name": "TV Unit",
+    "slug": "tv-unit",
+    "url": "services/home-interior/tv-unit/",
+    "summary": "TV units and media walls that hide wires, hold your devices and become the focus of the room.",
+    "includes": [
+     "Wall-mounted and floor-standing units",
+     "Concealed cable management",
+     "Back panels in veneer, fluted or stone finishes",
+     "Open and closed storage",
+     "Profile and cove lighting",
+     "Speaker and set-top box planning"
+    ],
+    "faqs": [
+     {
+      "q": "What is the ideal TV height?",
+      "a": "The centre of the screen at seated eye level, usually around 100 to 110 cm from the floor."
+     },
+     {
+      "q": "Can all wires be hidden?",
+      "a": "Yes, we plan conduits and cut-outs during design so wires are concealed."
+     }
+    ],
+    "image_tags": [
+     "tv"
+    ]
+   },
+   {
+    "name": "Outdoor Utility Area Space Planning",
+    "slug": "outdoor-utility-area-space-planning",
+    "url": "services/home-interior/outdoor-utility-area-space-planning/",
+    "summary": "Balconies, utility and wash areas planned to be practical, tidy and pleasant to use.",
+    "includes": [
+     "Washing machine and sink planning",
+     "Weather-resistant storage",
+     "Drying solutions",
+     "Balcony seating and planters",
+     "Anti-skid flooring",
+     "Outdoor lighting"
+    ],
+    "faqs": [
+     {
+      "q": "Which materials work outdoors?",
+      "a": "Weather-resistant laminates, aluminium, stone and treated wood hold up to sun and rain."
+     },
+     {
+      "q": "Can a small balcony have storage?",
+      "a": "Yes. Slim tall units and wall-mounted racks work well in compact balconies."
+     }
+    ],
+    "image_tags": [
+     "outdoor"
+    ]
+   },
+   {
+    "name": "Dining Room Interior",
+    "slug": "dining-room-interior",
+    "url": "services/home-interior/dining-room-interior/",
+    "summary": "Dining spaces that bring the family together, with the right table, lighting and storage.",
+    "includes": [
+     "Dining layout and table sizing",
+     "Statement pendant lighting",
+     "Crockery and sideboard units",
+     "Feature wall or panelling",
+     "Seating and upholstery",
+     "Integration with kitchen and living"
+    ],
+    "faqs": [
+     {
+      "q": "What size dining table do I need?",
+      "a": "Allow about 60 cm width per person and at least 90 cm clearance around the table."
+     },
+     {
+      "q": "Can the dining area be part of the living room?",
+      "a": "Yes. We use rugs, lighting and ceiling details to define the zone without walls."
+     }
+    ],
+    "image_tags": [
+     "dining"
+    ]
+   },
+   {
+    "name": "Bed Room Interior",
+    "slug": "bed-room-interior",
+    "url": "services/home-interior/bed-room-interior/",
+    "summary": "Calm, restful bedrooms with storage built in and lighting you can wind down with.",
+    "includes": [
+     "Bed and headboard design",
+     "Wardrobes and dressers",
+     "Study or work corner",
+     "Layered lighting plan",
+     "Curtains and soft furnishings",
+     "Kids and guest room planning"
+    ],
+    "faqs": [
+     {
+      "q": "How do I make a small bedroom feel bigger?",
+      "a": "Light colours, sliding wardrobes, mirrors and wall-mounted side tables open up the floor."
+     },
+     {
+      "q": "Can you design kids' rooms that grow with them?",
+      "a": "Yes, with flexible furniture and storage that adapts as they get older."
+     }
+    ],
+    "image_tags": [
+     "bedroom"
+    ]
+   },
+   {
+    "name": "Indoor Space Planning",
+    "slug": "indoor-space-planning",
+    "url": "services/home-interior/indoor-space-planning/",
+    "summary": "Floor plans that make the most of every square foot before a single cabinet is built.",
+    "includes": [
+     "Site measurement and drawings",
+     "Furniture layout options",
+     "Circulation and storage planning",
+     "Vastu-aware planning on request",
+     "Electrical and lighting layouts",
+     "2D drawings and 3D views"
+    ],
+    "faqs": [
+     {
+      "q": "Do you consider Vastu?",
+      "a": "Yes, on request. We balance Vastu guidance with light, ventilation and practical use."
+     },
+     {
+      "q": "Do I get drawings?",
+      "a": "You receive 2D layouts and 3D views of key spaces before execution begins."
+     }
+    ],
+    "image_tags": [
+     "planning"
+    ]
+   },
+   {
+    "name": "Home Painting Services",
+    "slug": "home-painting-services",
+    "url": "services/home-interior/home-painting-services/",
+    "summary": "Interior painting with careful preparation, clean edges and finishes that last.",
+    "includes": [
+     "Colour consultation",
+     "Surface repair and putty work",
+     "Emulsion, texture and designer finishes",
+     "Wood polish and enamel work",
+     "Furniture and floor protection",
+     "Post-painting clean-up"
+    ],
+    "faqs": [
+     {
+      "q": "How long does repainting a 2BHK take?",
+      "a": "Usually five to eight working days, depending on surface condition and finishes."
+     },
+     {
+      "q": "Which finish should I choose?",
+      "a": "Matt for living areas, and washable satin or sheen for kitchens, kids' rooms and corridors."
+     }
+    ],
+    "image_tags": [
+     "painting"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Office Interior",
+  "group_slug": "office-interior",
+  "intro": "Offices that help teams focus, meet and grow, delivered with the services, cabling and safety systems a workplace needs.",
+  "url": "services/office-interior/",
+  "services": [
+   {
+    "name": "Glazing Cladding",
+    "slug": "glazing-cladding",
+    "url": "services/office-interior/glazing-cladding/",
+    "summary": "Glass and cladding systems that bring in daylight and give your building a clean, modern face.",
+    "includes": [
+     "Structural and semi-unitised glazing",
+     "ACP and HPL cladding",
+     "Aluminium window and door systems",
+     "Performance and acoustic glass",
+     "Facade lighting provisions",
+     "Maintenance access planning"
+    ],
+    "faqs": [
+     {
+      "q": "What is the difference between glazing and cladding?",
+      "a": "Glazing is the glass portion of a facade; cladding is the solid outer skin, such as ACP, stone or HPL panels."
+     },
+     {
+      "q": "Does glazing make a space hot?",
+      "a": "Performance glass with the right coating reduces heat gain while keeping daylight."
+     }
+    ],
+    "image_tags": [
+     "glazing",
+     "cladding"
+    ]
+   },
+   {
+    "name": "False Ceiling",
+    "slug": "false-ceiling",
+    "url": "services/office-interior/false-ceiling/",
+    "summary": "Ceilings that hide services, improve acoustics and integrate lighting neatly.",
+    "includes": [
+     "Gypsum and POP ceilings",
+     "Grid and acoustic tile ceilings",
+     "Wooden and metal baffle ceilings",
+     "Cove and recessed lighting integration",
+     "Access panels for services",
+     "Fire-rated options"
+    ],
+    "faqs": [
+     {
+      "q": "Gypsum or POP?",
+      "a": "Gypsum boards are faster and more consistent; POP allows more freeform shapes."
+     },
+     {
+      "q": "Will a false ceiling reduce height?",
+      "a": "Usually by 4 to 8 inches. We plan the depth around lights and services."
+     }
+    ],
+    "image_tags": [
+     "false-ceiling"
+    ]
+   },
+   {
+    "name": "Flooring Designs",
+    "slug": "flooring-designs",
+    "url": "services/office-interior/flooring-designs/",
+    "summary": "Durable, good-looking floors chosen for traffic, maintenance and comfort.",
+    "includes": [
+     "Vitrified and porcelain tiles",
+     "Wooden and laminate flooring",
+     "Vinyl and SPC planks",
+     "Carpet tiles",
+     "Epoxy and polished concrete",
+     "Skirting and transition profiles"
+    ],
+    "faqs": [
+     {
+      "q": "Which flooring suits high footfall?",
+      "a": "Vitrified tiles, SPC vinyl and epoxy handle heavy traffic well."
+     },
+     {
+      "q": "Can new flooring go over old tiles?",
+      "a": "Often yes, with vinyl or laminate systems, after checking levels and moisture."
+     }
+    ],
+    "image_tags": [
+     "flooring"
+    ]
+   },
+   {
+    "name": "CCTV",
+    "slug": "cctv",
+    "url": "services/office-interior/cctv/",
+    "summary": "Camera systems planned for coverage, clarity and easy remote viewing.",
+    "includes": [
+     "Site survey and coverage plan",
+     "IP and HD camera installation",
+     "NVR and DVR setup",
+     "Mobile remote viewing",
+     "Concealed cabling",
+     "Maintenance support"
+    ],
+    "faqs": [
+     {
+      "q": "How many days of recording can I store?",
+      "a": "It depends on cameras and storage; typical setups keep 15 to 30 days."
+     },
+     {
+      "q": "Can I view cameras on my phone?",
+      "a": "Yes, we configure secure mobile viewing."
+     }
+    ],
+    "image_tags": [
+     "cctv"
+    ]
+   },
+   {
+    "name": "Access Control System",
+    "slug": "access-control-system",
+    "url": "services/office-interior/access-control-system/",
+    "summary": "Card, PIN, biometric and smart-lock access that keeps the right people in the right rooms.",
+    "includes": [
+     "Biometric and card readers",
+     "Smart locks and electromagnetic locks",
+     "Attendance integration",
+     "Visitor management",
+     "Door controllers and exit switches",
+     "User and access-level setup"
+    ],
+    "faqs": [
+     {
+      "q": "Can access control link to attendance?",
+      "a": "Yes, most biometric systems can export attendance reports."
+     },
+     {
+      "q": "What happens in a power cut?",
+      "a": "Systems run on battery backup, and locks are configured to fail safe for emergencies."
+     }
+    ],
+    "image_tags": [
+     "access"
+    ]
+   },
+   {
+    "name": "HAVC Works",
+    "slug": "havc-works",
+    "url": "services/office-interior/havc-works/",
+    "summary": "Heating, ventilation and air-conditioning planned with the ceiling and interiors, not after them.",
+    "includes": [
+     "Heat-load calculation",
+     "Split, cassette and ductable units",
+     "VRF and VRV coordination",
+     "Ducting and grille placement",
+     "Fresh-air and exhaust planning",
+     "Drain and service access"
+    ],
+    "faqs": [
+     {
+      "q": "Why plan HVAC with interiors?",
+      "a": "Ducts, grilles and units need ceiling space and access; planning together avoids rework."
+     },
+     {
+      "q": "Which AC type suits large spaces?",
+      "a": "Cassette, ductable or VRF systems usually suit larger floors better than many split units."
+     }
+    ],
+    "image_tags": [
+     "hvac"
+    ]
+   },
+   {
+    "name": "Door System",
+    "slug": "door-system",
+    "url": "services/office-interior/door-system/",
+    "summary": "Doors that look right, close quietly and stand up to daily use.",
+    "includes": [
+     "Flush and veneer doors",
+     "Glass and aluminium doors",
+     "Sliding and pivot systems",
+     "Fire-rated doors",
+     "Door closers and hardware",
+     "Automatic door options"
+    ],
+    "faqs": [
+     {
+      "q": "Which door suits a cabin?",
+      "a": "Glass doors keep cabins visually open; veneer or laminate doors give privacy."
+     },
+     {
+      "q": "Do you supply fire-rated doors?",
+      "a": "Yes, with matching frames and hardware, where your building requires them."
+     }
+    ],
+    "image_tags": [
+     "door"
+    ]
+   },
+   {
+    "name": "Cabin And Partitions",
+    "slug": "cabin-and-partitions",
+    "url": "services/office-interior/cabin-and-partitions/",
+    "summary": "Partitions and cabins that divide space while keeping light and openness.",
+    "includes": [
+     "Full-height glass partitions",
+     "Gypsum and drywall partitions",
+     "Demountable systems",
+     "Acoustic insulation",
+     "Manifestation films and branding",
+     "Cabins with integrated storage"
+    ],
+    "faqs": [
+     {
+      "q": "Are glass partitions soundproof?",
+      "a": "Double-glazed or laminated glass with acoustic seals reduces sound significantly."
+     },
+     {
+      "q": "Can partitions be moved later?",
+      "a": "Demountable systems can be reconfigured as your team changes."
+     }
+    ],
+    "image_tags": [
+     "cabin"
+    ]
+   },
+   {
+    "name": "Wall Designs",
+    "slug": "wall-designs",
+    "url": "services/office-interior/wall-designs/",
+    "summary": "Feature walls in panelling, texture, stone and graphics that express your brand or style.",
+    "includes": [
+     "Wood and fluted panelling",
+     "Stone and brick cladding",
+     "Textured and limewash finishes",
+     "Graphic and brand walls",
+     "Acoustic wall panels",
+     "Display niches and lighting"
+    ],
+    "faqs": [
+     {
+      "q": "What is the most durable wall finish?",
+      "a": "Laminate and HPL panels are very durable; stone suits heavy-use areas."
+     },
+     {
+      "q": "Can a brand wall include our logo?",
+      "a": "Yes, in acrylic, metal or backlit letters as part of the wall design."
+     }
+    ],
+    "image_tags": [
+     "wall"
+    ]
+   },
+   {
+    "name": "Fire and Safety",
+    "slug": "fire-and-safety",
+    "url": "services/office-interior/fire-and-safety/",
+    "summary": "Fire detection and safety provisions coordinated with interiors and local requirements.",
+    "includes": [
+     "Smoke and heat detectors",
+     "Fire alarm panels",
+     "Sprinkler coordination with ceilings",
+     "Fire extinguishers and signage",
+     "Emergency lighting",
+     "Fire-rated materials guidance"
+    ],
+    "faqs": [
+     {
+      "q": "Do interiors affect fire approvals?",
+      "a": "Yes. Ceilings, partitions and materials must be planned to keep detectors, sprinklers and exits effective."
+     },
+     {
+      "q": "Do you handle fire NOC?",
+      "a": "We coordinate with licensed fire consultants where an NOC is required."
+     }
+    ],
+    "image_tags": [
+     "fire"
+    ]
+   },
+   {
+    "name": "Lights Works",
+    "slug": "lights-works",
+    "url": "services/office-interior/lights-works/",
+    "summary": "Layered lighting that works for tasks, comfort and mood.",
+    "includes": [
+     "Lighting layout and lux planning",
+     "Recessed, track and profile lights",
+     "Decorative pendants and chandeliers",
+     "Cove and accent lighting",
+     "Dimming and scene control",
+     "Energy-efficient LED fittings"
+    ],
+    "faqs": [
+     {
+      "q": "What is layered lighting?",
+      "a": "A mix of ambient, task and accent lights so each space works for different needs."
+     },
+     {
+      "q": "Warm or cool white?",
+      "a": "Warm white suits homes and hospitality; neutral white suits work areas."
+     }
+    ],
+    "image_tags": [
+     "lights"
+    ]
+   },
+   {
+    "name": "Network Control",
+    "slug": "network-control",
+    "url": "services/office-interior/network-control/",
+    "summary": "Structured cabling and network infrastructure that keeps every desk and device connected.",
+    "includes": [
+     "Structured CAT6 and fibre cabling",
+     "Rack and patch panel setup",
+     "Wi-Fi coverage planning",
+     "Switch and router installation",
+     "Labelling and documentation",
+     "Server room planning"
+    ],
+    "faqs": [
+     {
+      "q": "Why structured cabling?",
+      "a": "It keeps the network neat, labelled and easy to expand or troubleshoot."
+     },
+     {
+      "q": "Can you plan Wi-Fi coverage?",
+      "a": "Yes, we place access points for even coverage across the floor."
+     }
+    ],
+    "image_tags": [
+     "network"
+    ]
+   },
+   {
+    "name": "Video Conferencing Works",
+    "slug": "video-conferencing-works",
+    "url": "services/office-interior/video-conferencing-works/",
+    "summary": "Meeting rooms with clear sound, sharp video and one-touch controls.",
+    "includes": [
+     "Room acoustics treatment",
+     "Camera and display placement",
+     "Ceiling and table microphones",
+     "Speaker systems",
+     "Wireless presentation",
+     "Cable management in tables"
+    ],
+    "faqs": [
+     {
+      "q": "Which platforms are supported?",
+      "a": "Rooms can be set up for Teams, Zoom, Google Meet and others."
+     },
+     {
+      "q": "Why does acoustics matter?",
+      "a": "Hard surfaces cause echo; panels and soft finishes make calls much clearer."
+     }
+    ],
+    "image_tags": [
+     "video-conf"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Commercial Interior",
+  "group_slug": "commercial-interior",
+  "intro": "Retail stores, restaurants, cafes, clinics and hospitality spaces designed to welcome customers and work hard every day.",
+  "url": "services/commercial-interior/",
+  "services": [
+   {
+    "name": "Glazing Cladding",
+    "slug": "glazing-cladding",
+    "url": "services/commercial-interior/glazing-cladding/",
+    "summary": "Glass and cladding systems that bring in daylight and give your building a clean, modern face.",
+    "includes": [
+     "Structural and semi-unitised glazing",
+     "ACP and HPL cladding",
+     "Aluminium window and door systems",
+     "Performance and acoustic glass",
+     "Facade lighting provisions",
+     "Maintenance access planning"
+    ],
+    "faqs": [
+     {
+      "q": "What is the difference between glazing and cladding?",
+      "a": "Glazing is the glass portion of a facade; cladding is the solid outer skin, such as ACP, stone or HPL panels."
+     },
+     {
+      "q": "Does glazing make a space hot?",
+      "a": "Performance glass with the right coating reduces heat gain while keeping daylight."
+     }
+    ],
+    "image_tags": [
+     "glazing",
+     "cladding"
+    ]
+   },
+   {
+    "name": "False Ceiling",
+    "slug": "false-ceiling",
+    "url": "services/commercial-interior/false-ceiling/",
+    "summary": "Ceilings that hide services, improve acoustics and integrate lighting neatly.",
+    "includes": [
+     "Gypsum and POP ceilings",
+     "Grid and acoustic tile ceilings",
+     "Wooden and metal baffle ceilings",
+     "Cove and recessed lighting integration",
+     "Access panels for services",
+     "Fire-rated options"
+    ],
+    "faqs": [
+     {
+      "q": "Gypsum or POP?",
+      "a": "Gypsum boards are faster and more consistent; POP allows more freeform shapes."
+     },
+     {
+      "q": "Will a false ceiling reduce height?",
+      "a": "Usually by 4 to 8 inches. We plan the depth around lights and services."
+     }
+    ],
+    "image_tags": [
+     "false-ceiling"
+    ]
+   },
+   {
+    "name": "Flooring Designs",
+    "slug": "flooring-designs",
+    "url": "services/commercial-interior/flooring-designs/",
+    "summary": "Durable, good-looking floors chosen for traffic, maintenance and comfort.",
+    "includes": [
+     "Vitrified and porcelain tiles",
+     "Wooden and laminate flooring",
+     "Vinyl and SPC planks",
+     "Carpet tiles",
+     "Epoxy and polished concrete",
+     "Skirting and transition profiles"
+    ],
+    "faqs": [
+     {
+      "q": "Which flooring suits high footfall?",
+      "a": "Vitrified tiles, SPC vinyl and epoxy handle heavy traffic well."
+     },
+     {
+      "q": "Can new flooring go over old tiles?",
+      "a": "Often yes, with vinyl or laminate systems, after checking levels and moisture."
+     }
+    ],
+    "image_tags": [
+     "flooring"
+    ]
+   },
+   {
+    "name": "CCTV",
+    "slug": "cctv",
+    "url": "services/commercial-interior/cctv/",
+    "summary": "Camera systems planned for coverage, clarity and easy remote viewing.",
+    "includes": [
+     "Site survey and coverage plan",
+     "IP and HD camera installation",
+     "NVR and DVR setup",
+     "Mobile remote viewing",
+     "Concealed cabling",
+     "Maintenance support"
+    ],
+    "faqs": [
+     {
+      "q": "How many days of recording can I store?",
+      "a": "It depends on cameras and storage; typical setups keep 15 to 30 days."
+     },
+     {
+      "q": "Can I view cameras on my phone?",
+      "a": "Yes, we configure secure mobile viewing."
+     }
+    ],
+    "image_tags": [
+     "cctv"
+    ]
+   },
+   {
+    "name": "Access Control System",
+    "slug": "access-control-system",
+    "url": "services/commercial-interior/access-control-system/",
+    "summary": "Card, PIN, biometric and smart-lock access that keeps the right people in the right rooms.",
+    "includes": [
+     "Biometric and card readers",
+     "Smart locks and electromagnetic locks",
+     "Attendance integration",
+     "Visitor management",
+     "Door controllers and exit switches",
+     "User and access-level setup"
+    ],
+    "faqs": [
+     {
+      "q": "Can access control link to attendance?",
+      "a": "Yes, most biometric systems can export attendance reports."
+     },
+     {
+      "q": "What happens in a power cut?",
+      "a": "Systems run on battery backup, and locks are configured to fail safe for emergencies."
+     }
+    ],
+    "image_tags": [
+     "access"
+    ]
+   },
+   {
+    "name": "HAVC Works",
+    "slug": "havc-works",
+    "url": "services/commercial-interior/havc-works/",
+    "summary": "Heating, ventilation and air-conditioning planned with the ceiling and interiors, not after them.",
+    "includes": [
+     "Heat-load calculation",
+     "Split, cassette and ductable units",
+     "VRF and VRV coordination",
+     "Ducting and grille placement",
+     "Fresh-air and exhaust planning",
+     "Drain and service access"
+    ],
+    "faqs": [
+     {
+      "q": "Why plan HVAC with interiors?",
+      "a": "Ducts, grilles and units need ceiling space and access; planning together avoids rework."
+     },
+     {
+      "q": "Which AC type suits large spaces?",
+      "a": "Cassette, ductable or VRF systems usually suit larger floors better than many split units."
+     }
+    ],
+    "image_tags": [
+     "hvac"
+    ]
+   },
+   {
+    "name": "Door System",
+    "slug": "door-system",
+    "url": "services/commercial-interior/door-system/",
+    "summary": "Doors that look right, close quietly and stand up to daily use.",
+    "includes": [
+     "Flush and veneer doors",
+     "Glass and aluminium doors",
+     "Sliding and pivot systems",
+     "Fire-rated doors",
+     "Door closers and hardware",
+     "Automatic door options"
+    ],
+    "faqs": [
+     {
+      "q": "Which door suits a cabin?",
+      "a": "Glass doors keep cabins visually open; veneer or laminate doors give privacy."
+     },
+     {
+      "q": "Do you supply fire-rated doors?",
+      "a": "Yes, with matching frames and hardware, where your building requires them."
+     }
+    ],
+    "image_tags": [
+     "door"
+    ]
+   },
+   {
+    "name": "Cabin And Partitions",
+    "slug": "cabin-and-partitions",
+    "url": "services/commercial-interior/cabin-and-partitions/",
+    "summary": "Partitions and cabins that divide space while keeping light and openness.",
+    "includes": [
+     "Full-height glass partitions",
+     "Gypsum and drywall partitions",
+     "Demountable systems",
+     "Acoustic insulation",
+     "Manifestation films and branding",
+     "Cabins with integrated storage"
+    ],
+    "faqs": [
+     {
+      "q": "Are glass partitions soundproof?",
+      "a": "Double-glazed or laminated glass with acoustic seals reduces sound significantly."
+     },
+     {
+      "q": "Can partitions be moved later?",
+      "a": "Demountable systems can be reconfigured as your team changes."
+     }
+    ],
+    "image_tags": [
+     "cabin"
+    ]
+   },
+   {
+    "name": "Wall Designs",
+    "slug": "wall-designs",
+    "url": "services/commercial-interior/wall-designs/",
+    "summary": "Feature walls in panelling, texture, stone and graphics that express your brand or style.",
+    "includes": [
+     "Wood and fluted panelling",
+     "Stone and brick cladding",
+     "Textured and limewash finishes",
+     "Graphic and brand walls",
+     "Acoustic wall panels",
+     "Display niches and lighting"
+    ],
+    "faqs": [
+     {
+      "q": "What is the most durable wall finish?",
+      "a": "Laminate and HPL panels are very durable; stone suits heavy-use areas."
+     },
+     {
+      "q": "Can a brand wall include our logo?",
+      "a": "Yes, in acrylic, metal or backlit letters as part of the wall design."
+     }
+    ],
+    "image_tags": [
+     "wall"
+    ]
+   },
+   {
+    "name": "Fire and Safety",
+    "slug": "fire-and-safety",
+    "url": "services/commercial-interior/fire-and-safety/",
+    "summary": "Fire detection and safety provisions coordinated with interiors and local requirements.",
+    "includes": [
+     "Smoke and heat detectors",
+     "Fire alarm panels",
+     "Sprinkler coordination with ceilings",
+     "Fire extinguishers and signage",
+     "Emergency lighting",
+     "Fire-rated materials guidance"
+    ],
+    "faqs": [
+     {
+      "q": "Do interiors affect fire approvals?",
+      "a": "Yes. Ceilings, partitions and materials must be planned to keep detectors, sprinklers and exits effective."
+     },
+     {
+      "q": "Do you handle fire NOC?",
+      "a": "We coordinate with licensed fire consultants where an NOC is required."
+     }
+    ],
+    "image_tags": [
+     "fire"
+    ]
+   },
+   {
+    "name": "Lights Works",
+    "slug": "lights-works",
+    "url": "services/commercial-interior/lights-works/",
+    "summary": "Layered lighting that works for tasks, comfort and mood.",
+    "includes": [
+     "Lighting layout and lux planning",
+     "Recessed, track and profile lights",
+     "Decorative pendants and chandeliers",
+     "Cove and accent lighting",
+     "Dimming and scene control",
+     "Energy-efficient LED fittings"
+    ],
+    "faqs": [
+     {
+      "q": "What is layered lighting?",
+      "a": "A mix of ambient, task and accent lights so each space works for different needs."
+     },
+     {
+      "q": "Warm or cool white?",
+      "a": "Warm white suits homes and hospitality; neutral white suits work areas."
+     }
+    ],
+    "image_tags": [
+     "lights"
+    ]
+   },
+   {
+    "name": "Network Control",
+    "slug": "network-control",
+    "url": "services/commercial-interior/network-control/",
+    "summary": "Structured cabling and network infrastructure that keeps every desk and device connected.",
+    "includes": [
+     "Structured CAT6 and fibre cabling",
+     "Rack and patch panel setup",
+     "Wi-Fi coverage planning",
+     "Switch and router installation",
+     "Labelling and documentation",
+     "Server room planning"
+    ],
+    "faqs": [
+     {
+      "q": "Why structured cabling?",
+      "a": "It keeps the network neat, labelled and easy to expand or troubleshoot."
+     },
+     {
+      "q": "Can you plan Wi-Fi coverage?",
+      "a": "Yes, we place access points for even coverage across the floor."
+     }
+    ],
+    "image_tags": [
+     "network"
+    ]
+   },
+   {
+    "name": "Video Conferencing Works",
+    "slug": "video-conferencing-works",
+    "url": "services/commercial-interior/video-conferencing-works/",
+    "summary": "Meeting rooms with clear sound, sharp video and one-touch controls.",
+    "includes": [
+     "Room acoustics treatment",
+     "Camera and display placement",
+     "Ceiling and table microphones",
+     "Speaker systems",
+     "Wireless presentation",
+     "Cable management in tables"
+    ],
+    "faqs": [
+     {
+      "q": "Which platforms are supported?",
+      "a": "Rooms can be set up for Teams, Zoom, Google Meet and others."
+     },
+     {
+      "q": "Why does acoustics matter?",
+      "a": "Hard surfaces cause echo; panels and soft finishes make calls much clearer."
+     }
+    ],
+    "image_tags": [
+     "video-conf"
+    ]
+   }
+  ]
+ }
+]

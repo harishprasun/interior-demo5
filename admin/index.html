@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en-IN" class="adm" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://images.unsplash.com; media-src 'self' blob:; font-src 'self'; frame-src 'self'; connect-src 'self' https://api.github.com; form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="robots" content="noindex, nofollow, noai, noimageai">
+<meta name="referrer" content="no-referrer">
+<title>Site editor</title>
+<link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/admin.css">
+<script src="../assets/js/site-config.js"></script>
+<script defer src="../assets/js/xlsx.js"></script>
+<script defer src="../assets/js/admin.js"></script>
+</head>
+<body>
+<noscript><p class="noscript">The site editor needs JavaScript.</p></noscript>
+
+<!-- ============ LOGIN ============ -->
+<section class="login" id="login" hidden>
+  <form class="login__card" id="loginForm" autocomplete="on">
+    <svg class="login__logo" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 38 20 20 38 2 20Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 30V20a8 8 0 0 1 16 0v10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    <h1>Site editor</h1>
+    <p class="muted">Log in to edit your website.</p>
+    <label for="lgTenant">Website id</label>
+    <input id="lgTenant" name="username" autocomplete="username" required pattern="[a-z0-9][a-z0-9\-]{1,39}" maxlength="40" autocapitalize="none" spellcheck="false">
+    <label for="lgPass">Password</label>
+    <input id="lgPass" name="password" type="password" autocomplete="current-password" required maxlength="128">
+    <button class="a-btn a-btn--pri" type="submit">Log in</button>
+    <p class="login__err" id="loginErr" role="alert"></p>
+    <details class="login__tool"><summary>Create a password hash (for the Excel sheet)</summary>
+      <label for="hTenant">Website id (or "owner")</label><input id="hTenant" maxlength="40" autocapitalize="none" spellcheck="false">
+      <label for="hPass">New password (12+ characters recommended)</label><input id="hPass" type="password" maxlength="128" autocomplete="new-password">
+      <button class="a-btn" type="button" id="hMake">Generate hash</button>
+      <output id="hOut" class="mono"></output>
+    </details>
+  </form>
+</section>
+
+<!-- ============ EDITOR ============ -->
+<div class="app" id="app" hidden>
+  <header class="bar">
+    <div class="bar__brand"><strong id="tName">Site editor</strong><span class="pill" id="tRole"></span><span class="pill pill--warn" id="draftFlag" hidden>Unpublished changes</span></div>
+    <label class="sr" for="pageSel">Page</label>
+    <select id="pageSel" class="bar__page"></select>
+    <div class="seg" role="group" aria-label="Preview size">
+      <button type="button" data-dev="390" aria-pressed="true" title="Phone">Phone</button>
+      <button type="button" data-dev="820" aria-pressed="false" title="Tablet">Tablet</button>
+      <button type="button" data-dev="1366" aria-pressed="false" title="Laptop">Laptop</button>
+    </div>
+    <div class="bar__hist"><button class="a-btn" type="button" id="undoBtn" disabled>Undo</button><button class="a-btn" type="button" id="redoBtn" disabled>Redo</button><span class="bar__scope" id="histScope">Select a section</span></div>
+    <div class="bar__act"><a class="a-btn" id="viewLive" target="_blank" rel="noopener">View live</a><button class="a-btn a-btn--pri" type="button" id="publishBtn">Publish</button><button class="a-btn a-btn--ghost" type="button" id="logoutBtn">Log out</button></div>
+  </header>
+  <aside class="side">
+    <nav class="tabs" role="tablist" aria-label="Editor panels">
+      <button role="tab" type="button" data-tab="sections" aria-selected="true">Sections</button>
+      <button role="tab" type="button" data-tab="edit" aria-selected="false">Edit</button>
+      <button role="tab" type="button" data-tab="business" aria-selected="false">Business</button>
+      <button role="tab" type="button" data-tab="theme" aria-selected="false">Theme</button>
+      <button role="tab" type="button" data-tab="media" aria-selected="false">Media</button>
+      <button role="tab" type="button" data-tab="menu" aria-selected="false" id="menuTab">Menu</button>
+      <button role="tab" type="button" data-tab="publish" aria-selected="false">Publish</button>
+    </nav>
+    <div class="panel" data-panel="sections"><p class="hint">Show or hide each section of this page. Each section keeps its own undo and redo history (3 steps).</p><ul class="secs" id="secList"></ul></div>
+    <div class="panel" data-panel="edit" hidden><div id="editBox"><p class="hint">Click any text, image, video or button in the preview to edit it. Text can also be typed directly in the preview.</p></div></div>
+    <div class="panel" data-panel="business" hidden><p class="hint">These details appear across every page. Blank fields use the values from your Excel sheet.</p><form id="bizForm" class="fields"></form></div>
+    <div class="panel" data-panel="theme" hidden><form id="themeForm" class="fields"></form><div id="contrast" class="contrast" aria-live="polite"></div></div>
+    <div class="panel" data-panel="media" hidden><div id="quota" class="quota"></div><ul id="mediaList" class="mlist"></ul></div>
+    <div class="panel" data-panel="menu" hidden><p class="hint">Choose which pages appear in the menus, footer and sitemap for this website.</p><div class="menu-tools"><button class="a-btn" type="button" id="menuAll">Show all</button><button class="a-btn" type="button" id="menuNone">Hide all</button><button class="a-btn" type="button" id="menuReset">Use Excel setting</button></div><ul id="menuTree" class="tree"></ul></div>
+    <div class="panel" data-panel="publish" hidden>
+      <h2>Publish to the live website</h2>
+      <p class="hint">Publishing saves your changes and uploads to the website's GitHub repository. The live site updates about one minute later.</p>
+      <form id="ghForm" class="fields">
+        <label for="ghRepo">Repository (owner/name)</label><input id="ghRepo" placeholder="your-github-name/your-repo" maxlength="140" spellcheck="false" autocapitalize="none">
+        <label for="ghBranch">Branch</label><input id="ghBranch" value="main" maxlength="60" spellcheck="false">
+        <label for="ghToken">GitHub access token</label><input id="ghToken" type="password" autocomplete="off" maxlength="255" spellcheck="false">
+        <p class="hint small">Use a fine-grained token with <b>Contents: read and write</b> on this one repository only. It is kept in this browser tab and cleared when you log out.</p>
+      </form>
+      <div class="pub-actions"><button class="a-btn a-btn--pri" type="button" id="publishBtn2">Publish now</button><button class="a-btn" type="button" id="exportBtn">Download changes (.json)</button><label class="a-btn" for="importFile">Import changes</label><input type="file" id="importFile" accept="application/json,.json" hidden><button class="a-btn a-btn--danger" type="button" id="discardBtn">Discard unpublished changes</button></div>
+      <ol class="log" id="pubLog" aria-live="polite"></ol>
+    </div>
+  </aside>
+  <main class="stage" id="stage"><div class="stage__frame" id="frameWrap"><iframe id="frame" title="Website preview"></iframe></div></main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
